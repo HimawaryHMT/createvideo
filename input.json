@@ -1,25 +1,25 @@
 {
-  "word": "Authentic",
-  "word_vi": "Chân thật",
-  "bg_query": "mirror",
+  "word": "Fearless",
+  "word_vi": "Không sợ hãi",
+  "bg_query": "storm",
   "scenes": [
     {
       "style": "question",
-      "en": "What does it mean to be authentic?",
-      "vi": "Chân thật là gì?"
+      "en": "What does it mean to be fearless?",
+      "vi": "Không sợ hãi là gì?"
     },
     {
       "style": "quote_dark",
-      "en": "Authentic is not \"showing everyone everything\".",
-      "vi": "Chân thật không phải là \"cho mọi người thấy mọi thứ về mình\"."
+      "en": "Fearless is not \"feeling no fear\".",
+      "vi": "Không sợ hãi không phải là \"không cảm thấy sợ\"."
     },
     {
       "style": "quote_gold",
-      "en": "Authentic is \"being true to who you are\".",
-      "vi": "Chân thật là \"sống đúng với con người thật của mình\"."
+      "en": "Fearless is \"refusing to let fear make your decisions\".",
+      "vi": "Không sợ hãi là \"không để nỗi sợ quyết định thay bạn\"."
     }
   ],
-  "caption": "Chân thật là gì ?",
+  "caption": "Không sợ hãi là gì ?",
   "hashtags": "#english #talkenglish #motivation #dongluc #dongluchoctap #cogang",
   "voice": "en-US-ChristopherNeural"
 }
