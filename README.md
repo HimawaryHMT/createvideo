@@ -1,4 +1,4 @@
-﻿# CreateVideo — Tạo video TikTok tiếng Anh giao tiếp tự động
+# CreateVideo — Tạo video TikTok tiếng Anh giao tiếp tự động
 
 Cong cu dong lenh tao video TikTok kieu kenh "Tieng Anh giao tiep online":
 mot tu vung tieng Anh + nghia tieng Viet, giong doc tu dong (edge-tts), nen video
@@ -129,18 +129,28 @@ xoay vong qua toan bo 110 tu roi moi lap lai.
 
 Khoi dong lai vong: xoa work/.last_idx.
 
-### Len lich Task Scheduler (da cai san)
+---
 
-- Task: CreateVideoDaily — chay run_daily.bat luc 16:00 hang ngay.
-- Quan ly:
-  schtasks /Query  /TN CreateVideoDaily
-  schtasks /Delete /TN CreateVideoDaily /F
-- Dang ky lai (neu can):
-  schtasks /Create /TN "CreateVideoDaily" /TR '"D:\Project Individual\CreateVideo\run_daily.bat"' /SC DAILY /ST 16:00 /F
-- run_daily.bat tu tim python hop le (path codex-runtime -> python -> py -3),
-  roi cd vao thu muc du an nen khong can quan tam duong dan tuong doi.
+## 6.1. Định dạng mới: English Quiz 16–18s (Tăng Retention & 1-Click .bat)
 
-Luu y: Task chi chay khi ban da dang nhap may. Neu tat may luc 16:00, video ngay do bo qua.
+Định dạng video trắc nghiệm tương tác giúp tăng tối đa tỷ lệ giữ chân người xem:
+* **Hook (0 - 3.5s)**: Giọng VN đọc câu hỏi + 3 lựa chọn A, B, C.
+* **Countdown (3.5s - 6.5s)**: Đồng hồ đếm ngược $3 \to 2 \to 1$ + SFX tích tắc đồng hồ.
+* **Reveal (6.5s - 8.5s)**: Đáp án đúng phát sáng xanh Emerald + SFX chuông Ding + Đọc câu tiếng Anh chuẩn.
+* **Giải thích (8.5s - 15.5s)**: Phân tích cấu trúc ngữ pháp ngắn gọn, chỉ rõ bẫy thường gặp.
+* **Outro (15.5s - 17.5s)**: Kêu gọi comment & follow.
+
+### Cách sử dụng:
+1. **Tự động 1-Click**: Click đúp vào file `run_quiz_daily.bat`. Hệ thống sẽ:
+   - Tự động lấy câu hỏi tiếp theo từ `quiz_pool.json` (ghi nhớ tiến độ tại `work/.quiz_last_idx`).
+   - Tự ghi vào `quiz_input.json`.
+   - Sinh video Full HD dọc 1080x1920 (16-18s) vào thư mục `output/`.
+2. **Chạy thủ công qua terminal**:
+   ```bash
+   python quiz_main.py quiz_input.json
+   ```
+3. **Thêm câu hỏi mới vào kho**:
+   Chỉ cần thêm 1 object vào mảng trong `quiz_pool.json` theo đúng cấu trúc của `quiz_input.json`.
 
 ---
 

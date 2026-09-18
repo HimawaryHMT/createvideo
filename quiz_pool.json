@@ -1,0 +1,3502 @@
+[
+  {
+    "id": "quiz_001",
+    "category": "Cấu trúc kinh điển",
+    "hook_text": "3 giây thử tài! Chọn đáp án nào?",
+    "question_vi": "“Tôi thích đọc sách hơn xem TV.”",
+    "options": [
+      {
+        "key": "A",
+        "text": "I prefer read books to watching TV."
+      },
+      {
+        "key": "B",
+        "text": "I prefer reading books to watching TV."
+      },
+      {
+        "key": "C",
+        "text": "I prefer reading books than watching TV."
+      }
+    ],
+    "correct_key": "B",
+    "reveal_text_vi": "Đáp án đúng là B!",
+    "reveal_text_en": "I prefer reading books to watching TV.",
+    "explanation": {
+      "title": "BẪY KINH ĐIỂN: PREFER + V-ING + TO + V-ING",
+      "main_rule": "prefer + V-ing + to + V-ing : thích làm việc này hơn việc kia",
+      "trap_note": "'to' trong cấu trúc này là giới từ, nên sau nó dùng V-ing.",
+      "voice_text": "'to' trong cấu trúc này là giới từ, nên sau nó dùng V-ing. Vì vậy đáp án đúng là I prefer reading books to watching TV."
+    },
+    "outro_text": "Bạn làm đúng không? Comment đáp án nhé!",
+    "voice_vi": "vi-VN-HoaiMyNeural",
+    "voice_en": "en-US-ChristopherNeural",
+    "bg_query": "city night lights",
+    "caption": "Bẫy ngữ pháp PREFER + V-ING + TO + V-ING ai cũng từng sai ít nhất 1 lần! #tienganh #quiz #englishquiz",
+    "hashtags": "#tienganh #learnontiktok #englishquiz #nguphaptienganh #hoctienganh"
+  },
+  {
+    "id": "quiz_002",
+    "category": "Cấu trúc kinh điển",
+    "hook_text": "3 giây thử tài! Chọn đáp án nào?",
+    "question_vi": "“Tôi đã quen với việc dậy sớm.”",
+    "options": [
+      {
+        "key": "A",
+        "text": "I'm used to wake up early."
+      },
+      {
+        "key": "B",
+        "text": "I'm used to waking up early."
+      },
+      {
+        "key": "C",
+        "text": "I'm use to waking up early."
+      }
+    ],
+    "correct_key": "B",
+    "reveal_text_vi": "Đáp án đúng là B!",
+    "reveal_text_en": "I'm used to waking up early.",
+    "explanation": {
+      "title": "BẪY KINH ĐIỂN: BE USED TO + V-ING",
+      "main_rule": "be used to + V-ing : quen với việc gì",
+      "trap_note": "'to' ở đây là giới từ nên động từ sau đó phải ở dạng V-ing.",
+      "voice_text": "'to' ở đây là giới từ nên động từ sau đó phải ở dạng V-ing. Vì vậy đáp án đúng là I'm used to waking up early."
+    },
+    "outro_text": "Bạn làm đúng không? Comment đáp án nhé!",
+    "voice_vi": "vi-VN-HoaiMyNeural",
+    "voice_en": "en-US-ChristopherNeural",
+    "bg_query": "beach sunset",
+    "caption": "Bẫy ngữ pháp BE USED TO + V-ING ai cũng từng sai ít nhất 1 lần! #tienganh #quiz #englishquiz",
+    "hashtags": "#tienganh #learnontiktok #englishquiz #nguphaptienganh #hoctienganh"
+  },
+  {
+    "id": "quiz_003",
+    "category": "Cấu trúc kinh điển",
+    "hook_text": "3 giây thử tài! Chọn đáp án nào?",
+    "question_vi": "“Cô ấy quen với việc làm việc dưới áp lực.”",
+    "options": [
+      {
+        "key": "A",
+        "text": "She's used to work under pressure."
+      },
+      {
+        "key": "B",
+        "text": "She's used to working under pressure."
+      },
+      {
+        "key": "C",
+        "text": "She's used working under pressure."
+      }
+    ],
+    "correct_key": "B",
+    "reveal_text_vi": "Đáp án đúng là B!",
+    "reveal_text_en": "She's used to working under pressure.",
+    "explanation": {
+      "title": "BẪY KINH ĐIỂN: BE USED TO + V-ING",
+      "main_rule": "be used to + V-ing : quen với việc gì",
+      "trap_note": "Sau 'be used to', dùng V-ing khi 'to' mang vai trò giới từ.",
+      "voice_text": "Sau 'be used to', dùng V-ing khi 'to' mang vai trò giới từ. Vì vậy đáp án đúng là She's used to working under pressure."
+    },
+    "outro_text": "Bạn làm đúng không? Comment đáp án nhé!",
+    "voice_vi": "vi-VN-HoaiMyNeural",
+    "voice_en": "en-US-ChristopherNeural",
+    "bg_query": "beach sunset",
+    "caption": "Bẫy ngữ pháp BE USED TO + V-ING ai cũng từng sai ít nhất 1 lần! #tienganh #quiz #englishquiz",
+    "hashtags": "#tienganh #learnontiktok #englishquiz #nguphaptienganh #hoctienganh"
+  },
+  {
+    "id": "quiz_004",
+    "category": "Cấu trúc kinh điển",
+    "hook_text": "3 giây thử tài! Chọn đáp án nào?",
+    "question_vi": "“Tôi đã quen với việc sống một mình.”",
+    "options": [
+      {
+        "key": "A",
+        "text": "I am accustomed to live alone."
+      },
+      {
+        "key": "B",
+        "text": "I am accustomed to living alone."
+      },
+      {
+        "key": "C",
+        "text": "I am accustomed living alone."
+      }
+    ],
+    "correct_key": "B",
+    "reveal_text_vi": "Đáp án đúng là B!",
+    "reveal_text_en": "I am accustomed to living alone.",
+    "explanation": {
+      "title": "BẪY KINH ĐIỂN: BE ACCUSTOMED TO + V-ING",
+      "main_rule": "be accustomed to + V-ing : quen với việc gì",
+      "trap_note": "Accustomed to cũng có 'to' là giới từ, vì vậy theo sau dùng V-ing.",
+      "voice_text": "Accustomed to cũng có 'to' là giới từ, vì vậy theo sau dùng V-ing. Vì vậy đáp án đúng là I am accustomed to living alone."
+    },
+    "outro_text": "Bạn làm đúng không? Comment đáp án nhé!",
+    "voice_vi": "vi-VN-HoaiMyNeural",
+    "voice_en": "en-US-ChristopherNeural",
+    "bg_query": "rainy window",
+    "caption": "Bẫy ngữ pháp BE ACCUSTOMED TO + V-ING ai cũng từng sai ít nhất 1 lần! #tienganh #quiz #englishquiz",
+    "hashtags": "#tienganh #learnontiktok #englishquiz #nguphaptienganh #hoctienganh"
+  },
+  {
+    "id": "quiz_005",
+    "category": "Cấu trúc kinh điển",
+    "hook_text": "3 giây thử tài! Chọn đáp án nào?",
+    "question_vi": "“Cô ấy đã quyết định rời đi.”",
+    "options": [
+      {
+        "key": "A",
+        "text": "She decided leaving."
+      },
+      {
+        "key": "B",
+        "text": "She decided to leave."
+      },
+      {
+        "key": "C",
+        "text": "She decided leave."
+      }
+    ],
+    "correct_key": "B",
+    "reveal_text_vi": "Đáp án đúng là B!",
+    "reveal_text_en": "She decided to leave.",
+    "explanation": {
+      "title": "BẪY KINH ĐIỂN: DECIDE + TO-V",
+      "main_rule": "decide + to V : quyết định làm gì",
+      "trap_note": "Sau decide thường dùng động từ nguyên mẫu có 'to'.",
+      "voice_text": "Sau decide thường dùng động từ nguyên mẫu có 'to'. Vì vậy đáp án đúng là She decided to leave."
+    },
+    "outro_text": "Bạn làm đúng không? Comment đáp án nhé!",
+    "voice_vi": "vi-VN-HoaiMyNeural",
+    "voice_en": "en-US-ChristopherNeural",
+    "bg_query": "beach sunset",
+    "caption": "Bẫy ngữ pháp DECIDE + TO-V ai cũng từng sai ít nhất 1 lần! #tienganh #quiz #englishquiz",
+    "hashtags": "#tienganh #learnontiktok #englishquiz #nguphaptienganh #hoctienganh"
+  },
+  {
+    "id": "quiz_006",
+    "category": "Cấu trúc kinh điển",
+    "hook_text": "3 giây thử tài! Chọn đáp án nào?",
+    "question_vi": "“Tôi hy vọng sẽ gặp bạn sớm.”",
+    "options": [
+      {
+        "key": "A",
+        "text": "I hope seeing you soon."
+      },
+      {
+        "key": "B",
+        "text": "I hope to see you soon."
+      },
+      {
+        "key": "C",
+        "text": "I hope see you soon."
+      }
+    ],
+    "correct_key": "B",
+    "reveal_text_vi": "Đáp án đúng là B!",
+    "reveal_text_en": "I hope to see you soon.",
+    "explanation": {
+      "title": "BẪY KINH ĐIỂN: HOPE + TO-V",
+      "main_rule": "hope + to V : hy vọng làm gì",
+      "trap_note": "Sau hope, dùng to + động từ nguyên mẫu.",
+      "voice_text": "Sau hope, dùng to + động từ nguyên mẫu. Vì vậy đáp án đúng là I hope to see you soon."
+    },
+    "outro_text": "Bạn làm đúng không? Comment đáp án nhé!",
+    "voice_vi": "vi-VN-HoaiMyNeural",
+    "voice_en": "en-US-ChristopherNeural",
+    "bg_query": "student studying english",
+    "caption": "Bẫy ngữ pháp HOPE + TO-V ai cũng từng sai ít nhất 1 lần! #tienganh #quiz #englishquiz",
+    "hashtags": "#tienganh #learnontiktok #englishquiz #nguphaptienganh #hoctienganh"
+  },
+  {
+    "id": "quiz_007",
+    "category": "Cấu trúc kinh điển",
+    "hook_text": "3 giây thử tài! Chọn đáp án nào?",
+    "question_vi": "“Anh ấy tránh nói về vấn đề đó.”",
+    "options": [
+      {
+        "key": "A",
+        "text": "He avoided to talk about it."
+      },
+      {
+        "key": "B",
+        "text": "He avoided talking about it."
+      },
+      {
+        "key": "C",
+        "text": "He avoided talk about it."
+      }
+    ],
+    "correct_key": "B",
+    "reveal_text_vi": "Đáp án đúng là B!",
+    "reveal_text_en": "He avoided talking about it.",
+    "explanation": {
+      "title": "BẪY KINH ĐIỂN: AVOID + V-ING",
+      "main_rule": "avoid + V-ing : tránh làm gì",
+      "trap_note": "Sau avoid phải dùng V-ing, không dùng to V.",
+      "voice_text": "Sau avoid phải dùng V-ing, không dùng to V. Vì vậy đáp án đúng là He avoided talking about it."
+    },
+    "outro_text": "Bạn làm đúng không? Comment đáp án nhé!",
+    "voice_vi": "vi-VN-HoaiMyNeural",
+    "voice_en": "en-US-ChristopherNeural",
+    "bg_query": "city night lights",
+    "caption": "Bẫy ngữ pháp AVOID + V-ING ai cũng từng sai ít nhất 1 lần! #tienganh #quiz #englishquiz",
+    "hashtags": "#tienganh #learnontiktok #englishquiz #nguphaptienganh #hoctienganh"
+  },
+  {
+    "id": "quiz_008",
+    "category": "Cấu trúc kinh điển",
+    "hook_text": "3 giây thử tài! Chọn đáp án nào?",
+    "question_vi": "“Cô ấy đề nghị giúp tôi.”",
+    "options": [
+      {
+        "key": "A",
+        "text": "She suggested to help me."
+      },
+      {
+        "key": "B",
+        "text": "She suggested helping me."
+      },
+      {
+        "key": "C",
+        "text": "She suggested help me."
+      }
+    ],
+    "correct_key": "B",
+    "reveal_text_vi": "Đáp án đúng là B!",
+    "reveal_text_en": "She suggested helping me.",
+    "explanation": {
+      "title": "BẪY KINH ĐIỂN: SUGGEST + V-ING",
+      "main_rule": "suggest + V-ing : đề nghị làm gì",
+      "trap_note": "Suggest khi theo sau là một hành động thường dùng V-ing.",
+      "voice_text": "Suggest khi theo sau là một hành động thường dùng V-ing. Vì vậy đáp án đúng là She suggested helping me."
+    },
+    "outro_text": "Bạn làm đúng không? Comment đáp án nhé!",
+    "voice_vi": "vi-VN-HoaiMyNeural",
+    "voice_en": "en-US-ChristopherNeural",
+    "bg_query": "train station travel",
+    "caption": "Bẫy ngữ pháp SUGGEST + V-ING ai cũng từng sai ít nhất 1 lần! #tienganh #quiz #englishquiz",
+    "hashtags": "#tienganh #learnontiktok #englishquiz #nguphaptienganh #hoctienganh"
+  },
+  {
+    "id": "quiz_009",
+    "category": "Cấu trúc kinh điển",
+    "hook_text": "3 giây thử tài! Chọn đáp án nào?",
+    "question_vi": "“Tôi không thể chịu được việc chờ đợi.”",
+    "options": [
+      {
+        "key": "A",
+        "text": "I can't stand to wait."
+      },
+      {
+        "key": "B",
+        "text": "I can't stand waiting."
+      },
+      {
+        "key": "C",
+        "text": "I can't stand wait."
+      }
+    ],
+    "correct_key": "B",
+    "reveal_text_vi": "Đáp án đúng là B!",
+    "reveal_text_en": "I can't stand waiting.",
+    "explanation": {
+      "title": "BẪY KINH ĐIỂN: CAN'T STAND + V-ING",
+      "main_rule": "can't stand + V-ing : không thể chịu nổi việc gì",
+      "trap_note": "Sau can't stand, V-ing là cấu trúc tự nhiên và phổ biến.",
+      "voice_text": "Sau can't stand, V-ing là cấu trúc tự nhiên và phổ biến. Vì vậy đáp án đúng là I can't stand waiting."
+    },
+    "outro_text": "Bạn làm đúng không? Comment đáp án nhé!",
+    "voice_vi": "vi-VN-HoaiMyNeural",
+    "voice_en": "en-US-ChristopherNeural",
+    "bg_query": "modern office laptop",
+    "caption": "Bẫy ngữ pháp CAN'T STAND + V-ING ai cũng từng sai ít nhất 1 lần! #tienganh #quiz #englishquiz",
+    "hashtags": "#tienganh #learnontiktok #englishquiz #nguphaptienganh #hoctienganh"
+  },
+  {
+    "id": "quiz_010",
+    "category": "Cấu trúc kinh điển",
+    "hook_text": "3 giây thử tài! Chọn đáp án nào?",
+    "question_vi": "“Cô ấy cứ phàn nàn về công việc.”",
+    "options": [
+      {
+        "key": "A",
+        "text": "She keeps complain about work."
+      },
+      {
+        "key": "B",
+        "text": "She keeps complaining about work."
+      },
+      {
+        "key": "C",
+        "text": "She keeps to complain about work."
+      }
+    ],
+    "correct_key": "B",
+    "reveal_text_vi": "Đáp án đúng là B!",
+    "reveal_text_en": "She keeps complaining about work.",
+    "explanation": {
+      "title": "BẪY KINH ĐIỂN: KEEP + V-ING",
+      "main_rule": "keep + V-ing : tiếp tục làm gì",
+      "trap_note": "Keep khi nói tiếp tục một hành động thường đi với V-ing.",
+      "voice_text": "Keep khi nói tiếp tục một hành động thường đi với V-ing. Vì vậy đáp án đúng là She keeps complaining about work."
+    },
+    "outro_text": "Bạn làm đúng không? Comment đáp án nhé!",
+    "voice_vi": "vi-VN-HoaiMyNeural",
+    "voice_en": "en-US-ChristopherNeural",
+    "bg_query": "cozy cafe",
+    "caption": "Bẫy ngữ pháp KEEP + V-ING ai cũng từng sai ít nhất 1 lần! #tienganh #quiz #englishquiz",
+    "hashtags": "#tienganh #learnontiktok #englishquiz #nguphaptienganh #hoctienganh"
+  },
+  {
+    "id": "quiz_011",
+    "category": "Cấu trúc kinh điển",
+    "hook_text": "3 giây thử tài! Chọn đáp án nào?",
+    "question_vi": "“Anh ấy hứa sẽ gọi cho tôi.”",
+    "options": [
+      {
+        "key": "A",
+        "text": "He promised calling me."
+      },
+      {
+        "key": "B",
+        "text": "He promised to call me."
+      },
+      {
+        "key": "C",
+        "text": "He promised call me."
+      }
+    ],
+    "correct_key": "B",
+    "reveal_text_vi": "Đáp án đúng là B!",
+    "reveal_text_en": "He promised to call me.",
+    "explanation": {
+      "title": "BẪY KINH ĐIỂN: PROMISE + TO-V",
+      "main_rule": "promise + to V : hứa làm gì",
+      "trap_note": "Sau promise dùng to + động từ nguyên mẫu.",
+      "voice_text": "Sau promise dùng to + động từ nguyên mẫu. Vì vậy đáp án đúng là He promised to call me."
+    },
+    "outro_text": "Bạn làm đúng không? Comment đáp án nhé!",
+    "voice_vi": "vi-VN-HoaiMyNeural",
+    "voice_en": "en-US-ChristopherNeural",
+    "bg_query": "train station travel",
+    "caption": "Bẫy ngữ pháp PROMISE + TO-V ai cũng từng sai ít nhất 1 lần! #tienganh #quiz #englishquiz",
+    "hashtags": "#tienganh #learnontiktok #englishquiz #nguphaptienganh #hoctienganh"
+  },
+  {
+    "id": "quiz_012",
+    "category": "Cấu trúc kinh điển",
+    "hook_text": "3 giây thử tài! Chọn đáp án nào?",
+    "question_vi": "“Tôi muốn học tiếng Anh.”",
+    "options": [
+      {
+        "key": "A",
+        "text": "I want learning English."
+      },
+      {
+        "key": "B",
+        "text": "I want to learn English."
+      },
+      {
+        "key": "C",
+        "text": "I want learn English."
+      }
+    ],
+    "correct_key": "B",
+    "reveal_text_vi": "Đáp án đúng là B!",
+    "reveal_text_en": "I want to learn English.",
+    "explanation": {
+      "title": "BẪY KINH ĐIỂN: WANT + TO-V",
+      "main_rule": "want + to V : muốn làm gì",
+      "trap_note": "Sau want dùng to + động từ nguyên mẫu.",
+      "voice_text": "Sau want dùng to + động từ nguyên mẫu. Vì vậy đáp án đúng là I want to learn English."
+    },
+    "outro_text": "Bạn làm đúng không? Comment đáp án nhé!",
+    "voice_vi": "vi-VN-HoaiMyNeural",
+    "voice_en": "en-US-ChristopherNeural",
+    "bg_query": "city night lights",
+    "caption": "Bẫy ngữ pháp WANT + TO-V ai cũng từng sai ít nhất 1 lần! #tienganh #quiz #englishquiz",
+    "hashtags": "#tienganh #learnontiktok #englishquiz #nguphaptienganh #hoctienganh"
+  },
+  {
+    "id": "quiz_013",
+    "category": "Cấu trúc kinh điển",
+    "hook_text": "3 giây thử tài! Chọn đáp án nào?",
+    "question_vi": "“Tôi thích nghe nhạc.”",
+    "options": [
+      {
+        "key": "A",
+        "text": "I enjoy to listen to music."
+      },
+      {
+        "key": "B",
+        "text": "I enjoy listening to music."
+      },
+      {
+        "key": "C",
+        "text": "I enjoy listen to music."
+      }
+    ],
+    "correct_key": "B",
+    "reveal_text_vi": "Đáp án đúng là B!",
+    "reveal_text_en": "I enjoy listening to music.",
+    "explanation": {
+      "title": "BẪY KINH ĐIỂN: ENJOY + V-ING",
+      "main_rule": "enjoy + V-ing : thích làm gì",
+      "trap_note": "Sau enjoy phải dùng V-ing.",
+      "voice_text": "Sau enjoy phải dùng V-ing. Vì vậy đáp án đúng là I enjoy listening to music."
+    },
+    "outro_text": "Bạn làm đúng không? Comment đáp án nhé!",
+    "voice_vi": "vi-VN-HoaiMyNeural",
+    "voice_en": "en-US-ChristopherNeural",
+    "bg_query": "cozy cafe",
+    "caption": "Bẫy ngữ pháp ENJOY + V-ING ai cũng từng sai ít nhất 1 lần! #tienganh #quiz #englishquiz",
+    "hashtags": "#tienganh #learnontiktok #englishquiz #nguphaptienganh #hoctienganh"
+  },
+  {
+    "id": "quiz_014",
+    "category": "Cấu trúc kinh điển",
+    "hook_text": "3 giây thử tài! Chọn đáp án nào?",
+    "question_vi": "“Anh ấy đề nghị đưa tôi về nhà.”",
+    "options": [
+      {
+        "key": "A",
+        "text": "He offered driving me home."
+      },
+      {
+        "key": "B",
+        "text": "He offered to drive me home."
+      },
+      {
+        "key": "C",
+        "text": "He offered drive me home."
+      }
+    ],
+    "correct_key": "B",
+    "reveal_text_vi": "Đáp án đúng là B!",
+    "reveal_text_en": "He offered to drive me home.",
+    "explanation": {
+      "title": "BẪY KINH ĐIỂN: OFFER + TO-V",
+      "main_rule": "offer + to V : đề nghị làm gì",
+      "trap_note": "Offer khi nói đề nghị thực hiện hành động dùng to V.",
+      "voice_text": "Offer khi nói đề nghị thực hiện hành động dùng to V. Vì vậy đáp án đúng là He offered to drive me home."
+    },
+    "outro_text": "Bạn làm đúng không? Comment đáp án nhé!",
+    "voice_vi": "vi-VN-HoaiMyNeural",
+    "voice_en": "en-US-ChristopherNeural",
+    "bg_query": "rainy window",
+    "caption": "Bẫy ngữ pháp OFFER + TO-V ai cũng từng sai ít nhất 1 lần! #tienganh #quiz #englishquiz",
+    "hashtags": "#tienganh #learnontiktok #englishquiz #nguphaptienganh #hoctienganh"
+  },
+  {
+    "id": "quiz_015",
+    "category": "Cấu trúc kinh điển",
+    "hook_text": "3 giây thử tài! Chọn đáp án nào?",
+    "question_vi": "“Cô ấy từ chối trả lời.”",
+    "options": [
+      {
+        "key": "A",
+        "text": "She refused answering."
+      },
+      {
+        "key": "B",
+        "text": "She refused to answer."
+      },
+      {
+        "key": "C",
+        "text": "She refused answer."
+      }
+    ],
+    "correct_key": "B",
+    "reveal_text_vi": "Đáp án đúng là B!",
+    "reveal_text_en": "She refused to answer.",
+    "explanation": {
+      "title": "BẪY KINH ĐIỂN: REFUSE + TO-V",
+      "main_rule": "refuse + to V : từ chối làm gì",
+      "trap_note": "Sau refuse dùng to + động từ nguyên mẫu.",
+      "voice_text": "Sau refuse dùng to + động từ nguyên mẫu. Vì vậy đáp án đúng là She refused to answer."
+    },
+    "outro_text": "Bạn làm đúng không? Comment đáp án nhé!",
+    "voice_vi": "vi-VN-HoaiMyNeural",
+    "voice_en": "en-US-ChristopherNeural",
+    "bg_query": "city night lights",
+    "caption": "Bẫy ngữ pháp REFUSE + TO-V ai cũng từng sai ít nhất 1 lần! #tienganh #quiz #englishquiz",
+    "hashtags": "#tienganh #learnontiktok #englishquiz #nguphaptienganh #hoctienganh"
+  },
+  {
+    "id": "quiz_016",
+    "category": "Cấu trúc kinh điển",
+    "hook_text": "3 giây thử tài! Chọn đáp án nào?",
+    "question_vi": "“Tôi nhớ đã gặp anh ấy.”",
+    "options": [
+      {
+        "key": "A",
+        "text": "I remember to meet him."
+      },
+      {
+        "key": "B",
+        "text": "I remember meeting him."
+      },
+      {
+        "key": "C",
+        "text": "I remember meet him."
+      }
+    ],
+    "correct_key": "B",
+    "reveal_text_vi": "Đáp án đúng là B!",
+    "reveal_text_en": "I remember meeting him.",
+    "explanation": {
+      "title": "BẪY KINH ĐIỂN: REMEMBER + V-ING",
+      "main_rule": "remember + V-ing : nhớ đã làm gì",
+      "trap_note": "Remember + V-ing nói về việc nhớ lại một hành động đã xảy ra.",
+      "voice_text": "Remember + V-ing nói về việc nhớ lại một hành động đã xảy ra. Vì vậy đáp án đúng là I remember meeting him."
+    },
+    "outro_text": "Bạn làm đúng không? Comment đáp án nhé!",
+    "voice_vi": "vi-VN-HoaiMyNeural",
+    "voice_en": "en-US-ChristopherNeural",
+    "bg_query": "beach sunset",
+    "caption": "Bẫy ngữ pháp REMEMBER + V-ING ai cũng từng sai ít nhất 1 lần! #tienganh #quiz #englishquiz",
+    "hashtags": "#tienganh #learnontiktok #englishquiz #nguphaptienganh #hoctienganh"
+  },
+  {
+    "id": "quiz_017",
+    "category": "Cấu trúc kinh điển",
+    "hook_text": "3 giây thử tài! Chọn đáp án nào?",
+    "question_vi": "“Đừng quên khóa cửa.”",
+    "options": [
+      {
+        "key": "A",
+        "text": "Don't forget locking the door."
+      },
+      {
+        "key": "B",
+        "text": "Don't forget to lock the door."
+      },
+      {
+        "key": "C",
+        "text": "Don't forget lock the door."
+      }
+    ],
+    "correct_key": "B",
+    "reveal_text_vi": "Đáp án đúng là B!",
+    "reveal_text_en": "Don't forget to lock the door.",
+    "explanation": {
+      "title": "BẪY KINH ĐIỂN: FORGET + TO-V",
+      "main_rule": "forget + to V : quên phải làm gì",
+      "trap_note": "Forget + to V nói về việc quên thực hiện một hành động.",
+      "voice_text": "Forget + to V nói về việc quên thực hiện một hành động. Vì vậy đáp án đúng là Don't forget to lock the door."
+    },
+    "outro_text": "Bạn làm đúng không? Comment đáp án nhé!",
+    "voice_vi": "vi-VN-HoaiMyNeural",
+    "voice_en": "en-US-ChristopherNeural",
+    "bg_query": "modern office laptop",
+    "caption": "Bẫy ngữ pháp FORGET + TO-V ai cũng từng sai ít nhất 1 lần! #tienganh #quiz #englishquiz",
+    "hashtags": "#tienganh #learnontiktok #englishquiz #nguphaptienganh #hoctienganh"
+  },
+  {
+    "id": "quiz_018",
+    "category": "Cấu trúc kinh điển",
+    "hook_text": "3 giây thử tài! Chọn đáp án nào?",
+    "question_vi": "“Tôi dừng lại để hút thuốc.”",
+    "options": [
+      {
+        "key": "A",
+        "text": "I stopped smoking."
+      },
+      {
+        "key": "B",
+        "text": "I stopped to smoke."
+      },
+      {
+        "key": "C",
+        "text": "I stopped smoke."
+      }
+    ],
+    "correct_key": "B",
+    "reveal_text_vi": "Đáp án đúng là B!",
+    "reveal_text_en": "I stopped to smoke.",
+    "explanation": {
+      "title": "BẪY KINH ĐIỂN: STOP + TO-V",
+      "main_rule": "stop + to V : dừng việc đang làm để làm việc khác",
+      "trap_note": "Stop + to V diễn tả dừng một hành động để thực hiện hành động khác.",
+      "voice_text": "Stop + to V diễn tả dừng một hành động để thực hiện hành động khác. Vì vậy đáp án đúng là I stopped to smoke."
+    },
+    "outro_text": "Bạn làm đúng không? Comment đáp án nhé!",
+    "voice_vi": "vi-VN-HoaiMyNeural",
+    "voice_en": "en-US-ChristopherNeural",
+    "bg_query": "sunset airport travel",
+    "caption": "Bẫy ngữ pháp STOP + TO-V ai cũng từng sai ít nhất 1 lần! #tienganh #quiz #englishquiz",
+    "hashtags": "#tienganh #learnontiktok #englishquiz #nguphaptienganh #hoctienganh"
+  },
+  {
+    "id": "quiz_019",
+    "category": "Cấu trúc kinh điển",
+    "hook_text": "3 giây thử tài! Chọn đáp án nào?",
+    "question_vi": "“Tôi đã ngừng hút thuốc.”",
+    "options": [
+      {
+        "key": "A",
+        "text": "I stopped to smoke."
+      },
+      {
+        "key": "B",
+        "text": "I stopped smoking."
+      },
+      {
+        "key": "C",
+        "text": "I stopped smoke."
+      }
+    ],
+    "correct_key": "B",
+    "reveal_text_vi": "Đáp án đúng là B!",
+    "reveal_text_en": "I stopped smoking.",
+    "explanation": {
+      "title": "BẪY KINH ĐIỂN: STOP + V-ING",
+      "main_rule": "stop + V-ing : ngừng hẳn việc gì",
+      "trap_note": "Stop + V-ing nghĩa là chấm dứt một hành động.",
+      "voice_text": "Stop + V-ing nghĩa là chấm dứt một hành động. Vì vậy đáp án đúng là I stopped smoking."
+    },
+    "outro_text": "Bạn làm đúng không? Comment đáp án nhé!",
+    "voice_vi": "vi-VN-HoaiMyNeural",
+    "voice_en": "en-US-ChristopherNeural",
+    "bg_query": "cozy cafe",
+    "caption": "Bẫy ngữ pháp STOP + V-ING ai cũng từng sai ít nhất 1 lần! #tienganh #quiz #englishquiz",
+    "hashtags": "#tienganh #learnontiktok #englishquiz #nguphaptienganh #hoctienganh"
+  },
+  {
+    "id": "quiz_020",
+    "category": "Cấu trúc kinh điển",
+    "hook_text": "3 giây thử tài! Chọn đáp án nào?",
+    "question_vi": "“Anh ấy tiếp tục nói.”",
+    "options": [
+      {
+        "key": "A",
+        "text": "He continued talking."
+      },
+      {
+        "key": "B",
+        "text": "He continued to talk."
+      },
+      {
+        "key": "C",
+        "text": "Cả A và B đều đúng."
+      }
+    ],
+    "correct_key": "C",
+    "reveal_text_vi": "Đáp án đúng là C!",
+    "reveal_text_en": "Cả A và B đều đúng.",
+    "explanation": {
+      "title": "BẪY KINH ĐIỂN: CONTINUE + V-ING / TO-V",
+      "main_rule": "continue + V-ing hoặc to V : tiếp tục làm gì",
+      "trap_note": "Continue có thể đi với cả V-ing và to V.",
+      "voice_text": "Continue có thể đi với cả V-ing và to V. Vì vậy đáp án đúng là Cả A và B đều đúng."
+    },
+    "outro_text": "Bạn làm đúng không? Comment đáp án nhé!",
+    "voice_vi": "vi-VN-HoaiMyNeural",
+    "voice_en": "en-US-ChristopherNeural",
+    "bg_query": "beach sunset",
+    "caption": "Bẫy ngữ pháp CONTINUE + V-ING / TO-V ai cũng từng sai ít nhất 1 lần! #tienganh #quiz #englishquiz",
+    "hashtags": "#tienganh #learnontiktok #englishquiz #nguphaptienganh #hoctienganh"
+  },
+  {
+    "id": "quiz_021",
+    "category": "Cấu trúc kinh điển",
+    "hook_text": "3 giây thử tài! Chọn đáp án nào?",
+    "question_vi": "“Tôi đã làm bài tập trước khi đi ngủ.”",
+    "options": [
+      {
+        "key": "A",
+        "text": "I did my homework before go to bed."
+      },
+      {
+        "key": "B",
+        "text": "I did my homework before going to bed."
+      },
+      {
+        "key": "C",
+        "text": "I did my homework before to go to bed."
+      }
+    ],
+    "correct_key": "B",
+    "reveal_text_vi": "Đáp án đúng là B!",
+    "reveal_text_en": "I did my homework before going to bed.",
+    "explanation": {
+      "title": "BẪY KINH ĐIỂN: BEFORE + V-ING",
+      "main_rule": "before + V-ing : trước khi làm gì",
+      "trap_note": "Khi chủ ngữ được hiểu giống nhau, before có thể theo sau bởi V-ing.",
+      "voice_text": "Khi chủ ngữ được hiểu giống nhau, before có thể theo sau bởi V-ing. Vì vậy đáp án đúng là I did my homework before going to bed."
+    },
+    "outro_text": "Bạn làm đúng không? Comment đáp án nhé!",
+    "voice_vi": "vi-VN-HoaiMyNeural",
+    "voice_en": "en-US-ChristopherNeural",
+    "bg_query": "student studying english",
+    "caption": "Bẫy ngữ pháp BEFORE + V-ING ai cũng từng sai ít nhất 1 lần! #tienganh #quiz #englishquiz",
+    "hashtags": "#tienganh #learnontiktok #englishquiz #nguphaptienganh #hoctienganh"
+  },
+  {
+    "id": "quiz_022",
+    "category": "Cấu trúc kinh điển",
+    "hook_text": "3 giây thử tài! Chọn đáp án nào?",
+    "question_vi": "“Sau khi ăn, tôi đi bộ.”",
+    "options": [
+      {
+        "key": "A",
+        "text": "After eat, I went for a walk."
+      },
+      {
+        "key": "B",
+        "text": "After eating, I went for a walk."
+      },
+      {
+        "key": "C",
+        "text": "After to eat, I went for a walk."
+      }
+    ],
+    "correct_key": "B",
+    "reveal_text_vi": "Đáp án đúng là B!",
+    "reveal_text_en": "After eating, I went for a walk.",
+    "explanation": {
+      "title": "BẪY KINH ĐIỂN: AFTER + V-ING",
+      "main_rule": "after + V-ing : sau khi làm gì",
+      "trap_note": "After + V-ing là cấu trúc rút gọn phổ biến.",
+      "voice_text": "After + V-ing là cấu trúc rút gọn phổ biến. Vì vậy đáp án đúng là After eating, I went for a walk."
+    },
+    "outro_text": "Bạn làm đúng không? Comment đáp án nhé!",
+    "voice_vi": "vi-VN-HoaiMyNeural",
+    "voice_en": "en-US-ChristopherNeural",
+    "bg_query": "sunset airport travel",
+    "caption": "Bẫy ngữ pháp AFTER + V-ING ai cũng từng sai ít nhất 1 lần! #tienganh #quiz #englishquiz",
+    "hashtags": "#tienganh #learnontiktok #englishquiz #nguphaptienganh #hoctienganh"
+  },
+  {
+    "id": "quiz_023",
+    "category": "Cấu trúc kinh điển",
+    "hook_text": "3 giây thử tài! Chọn đáp án nào?",
+    "question_vi": "“Thay vì lái xe, tôi đi xe buýt.”",
+    "options": [
+      {
+        "key": "A",
+        "text": "Instead of drive, I took the bus."
+      },
+      {
+        "key": "B",
+        "text": "Instead of driving, I took the bus."
+      },
+      {
+        "key": "C",
+        "text": "Instead of to drive, I took the bus."
+      }
+    ],
+    "correct_key": "B",
+    "reveal_text_vi": "Đáp án đúng là B!",
+    "reveal_text_en": "Instead of driving, I took the bus.",
+    "explanation": {
+      "title": "BẪY KINH ĐIỂN: INSTEAD OF + V-ING",
+      "main_rule": "instead of + V-ing : thay vì làm gì",
+      "trap_note": "Of là giới từ nên sau đó dùng V-ing.",
+      "voice_text": "Of là giới từ nên sau đó dùng V-ing. Vì vậy đáp án đúng là Instead of driving, I took the bus."
+    },
+    "outro_text": "Bạn làm đúng không? Comment đáp án nhé!",
+    "voice_vi": "vi-VN-HoaiMyNeural",
+    "voice_en": "en-US-ChristopherNeural",
+    "bg_query": "city night lights",
+    "caption": "Bẫy ngữ pháp INSTEAD OF + V-ING ai cũng từng sai ít nhất 1 lần! #tienganh #quiz #englishquiz",
+    "hashtags": "#tienganh #learnontiktok #englishquiz #nguphaptienganh #hoctienganh"
+  },
+  {
+    "id": "quiz_024",
+    "category": "Cấu trúc kinh điển",
+    "hook_text": "3 giây thử tài! Chọn đáp án nào?",
+    "question_vi": "“Cô ấy giỏi chơi piano.”",
+    "options": [
+      {
+        "key": "A",
+        "text": "She's good at play the piano."
+      },
+      {
+        "key": "B",
+        "text": "She's good at playing the piano."
+      },
+      {
+        "key": "C",
+        "text": "She's good at to play the piano."
+      }
+    ],
+    "correct_key": "B",
+    "reveal_text_vi": "Đáp án đúng là B!",
+    "reveal_text_en": "She's good at playing the piano.",
+    "explanation": {
+      "title": "BẪY KINH ĐIỂN: GOOD AT + V-ING",
+      "main_rule": "be good at + V-ing : giỏi làm gì",
+      "trap_note": "At là giới từ, nên động từ theo sau dùng V-ing.",
+      "voice_text": "At là giới từ, nên động từ theo sau dùng V-ing. Vì vậy đáp án đúng là She's good at playing the piano."
+    },
+    "outro_text": "Bạn làm đúng không? Comment đáp án nhé!",
+    "voice_vi": "vi-VN-HoaiMyNeural",
+    "voice_en": "en-US-ChristopherNeural",
+    "bg_query": "city night lights",
+    "caption": "Bẫy ngữ pháp GOOD AT + V-ING ai cũng từng sai ít nhất 1 lần! #tienganh #quiz #englishquiz",
+    "hashtags": "#tienganh #learnontiktok #englishquiz #nguphaptienganh #hoctienganh"
+  },
+  {
+    "id": "quiz_025",
+    "category": "Cấu trúc kinh điển",
+    "hook_text": "3 giây thử tài! Chọn đáp án nào?",
+    "question_vi": "“Anh ấy quan tâm đến việc học tiếng Anh.”",
+    "options": [
+      {
+        "key": "A",
+        "text": "He's interested in learn English."
+      },
+      {
+        "key": "B",
+        "text": "He's interested in learning English."
+      },
+      {
+        "key": "C",
+        "text": "He's interested in to learn English."
+      }
+    ],
+    "correct_key": "B",
+    "reveal_text_vi": "Đáp án đúng là B!",
+    "reveal_text_en": "He's interested in learning English.",
+    "explanation": {
+      "title": "BẪY KINH ĐIỂN: INTERESTED IN + V-ING",
+      "main_rule": "be interested in + V-ing : quan tâm/hứng thú với việc gì",
+      "trap_note": "In là giới từ nên theo sau dùng V-ing.",
+      "voice_text": "In là giới từ nên theo sau dùng V-ing. Vì vậy đáp án đúng là He's interested in learning English."
+    },
+    "outro_text": "Bạn làm đúng không? Comment đáp án nhé!",
+    "voice_vi": "vi-VN-HoaiMyNeural",
+    "voice_en": "en-US-ChristopherNeural",
+    "bg_query": "modern office laptop",
+    "caption": "Bẫy ngữ pháp INTERESTED IN + V-ING ai cũng từng sai ít nhất 1 lần! #tienganh #quiz #englishquiz",
+    "hashtags": "#tienganh #learnontiktok #englishquiz #nguphaptienganh #hoctienganh"
+  },
+  {
+    "id": "quiz_026",
+    "category": "Cấu trúc kinh điển",
+    "hook_text": "3 giây thử tài! Chọn đáp án nào?",
+    "question_vi": "“Cô ấy chịu trách nhiệm tổ chức sự kiện.”",
+    "options": [
+      {
+        "key": "A",
+        "text": "She's responsible for organize the event."
+      },
+      {
+        "key": "B",
+        "text": "She's responsible for organizing the event."
+      },
+      {
+        "key": "C",
+        "text": "She's responsible to organizing the event."
+      }
+    ],
+    "correct_key": "B",
+    "reveal_text_vi": "Đáp án đúng là B!",
+    "reveal_text_en": "She's responsible for organizing the event.",
+    "explanation": {
+      "title": "BẪY KINH ĐIỂN: RESPONSIBLE FOR + V-ING",
+      "main_rule": "be responsible for + V-ing : chịu trách nhiệm làm gì",
+      "trap_note": "For là giới từ nên theo sau dùng V-ing.",
+      "voice_text": "For là giới từ nên theo sau dùng V-ing. Vì vậy đáp án đúng là She's responsible for organizing the event."
+    },
+    "outro_text": "Bạn làm đúng không? Comment đáp án nhé!",
+    "voice_vi": "vi-VN-HoaiMyNeural",
+    "voice_en": "en-US-ChristopherNeural",
+    "bg_query": "coffee study desk",
+    "caption": "Bẫy ngữ pháp RESPONSIBLE FOR + V-ING ai cũng từng sai ít nhất 1 lần! #tienganh #quiz #englishquiz",
+    "hashtags": "#tienganh #learnontiktok #englishquiz #nguphaptienganh #hoctienganh"
+  },
+  {
+    "id": "quiz_027",
+    "category": "Cấu trúc kinh điển",
+    "hook_text": "3 giây thử tài! Chọn đáp án nào?",
+    "question_vi": "“Tôi không quen lái xe bên trái.”",
+    "options": [
+      {
+        "key": "A",
+        "text": "I'm not familiar with drive on the left."
+      },
+      {
+        "key": "B",
+        "text": "I'm not familiar with driving on the left."
+      },
+      {
+        "key": "C",
+        "text": "I'm not familiar to driving on the left."
+      }
+    ],
+    "correct_key": "B",
+    "reveal_text_vi": "Đáp án đúng là B!",
+    "reveal_text_en": "I'm not familiar with driving on the left.",
+    "explanation": {
+      "title": "BẪY KINH ĐIỂN: FAMILIAR WITH + V-ING",
+      "main_rule": "be familiar with + V-ing : quen thuộc với việc gì",
+      "trap_note": "With là giới từ nên động từ sau đó dùng V-ing.",
+      "voice_text": "With là giới từ nên động từ sau đó dùng V-ing. Vì vậy đáp án đúng là I'm not familiar with driving on the left."
+    },
+    "outro_text": "Bạn làm đúng không? Comment đáp án nhé!",
+    "voice_vi": "vi-VN-HoaiMyNeural",
+    "voice_en": "en-US-ChristopherNeural",
+    "bg_query": "cozy cafe",
+    "caption": "Bẫy ngữ pháp FAMILIAR WITH + V-ING ai cũng từng sai ít nhất 1 lần! #tienganh #quiz #englishquiz",
+    "hashtags": "#tienganh #learnontiktok #englishquiz #nguphaptienganh #hoctienganh"
+  },
+  {
+    "id": "quiz_028",
+    "category": "Cấu trúc kinh điển",
+    "hook_text": "3 giây thử tài! Chọn đáp án nào?",
+    "question_vi": "“Cô ấy sợ nói trước đám đông.”",
+    "options": [
+      {
+        "key": "A",
+        "text": "She's afraid of speak in public."
+      },
+      {
+        "key": "B",
+        "text": "She's afraid of speaking in public."
+      },
+      {
+        "key": "C",
+        "text": "She's afraid to speaking in public."
+      }
+    ],
+    "correct_key": "B",
+    "reveal_text_vi": "Đáp án đúng là B!",
+    "reveal_text_en": "She's afraid of speaking in public.",
+    "explanation": {
+      "title": "BẪY KINH ĐIỂN: AFRAID OF + V-ING",
+      "main_rule": "be afraid of + V-ing : sợ việc gì",
+      "trap_note": "Of là giới từ nên theo sau dùng V-ing.",
+      "voice_text": "Of là giới từ nên theo sau dùng V-ing. Vì vậy đáp án đúng là She's afraid of speaking in public."
+    },
+    "outro_text": "Bạn làm đúng không? Comment đáp án nhé!",
+    "voice_vi": "vi-VN-HoaiMyNeural",
+    "voice_en": "en-US-ChristopherNeural",
+    "bg_query": "modern office laptop",
+    "caption": "Bẫy ngữ pháp AFRAID OF + V-ING ai cũng từng sai ít nhất 1 lần! #tienganh #quiz #englishquiz",
+    "hashtags": "#tienganh #learnontiktok #englishquiz #nguphaptienganh #hoctienganh"
+  },
+  {
+    "id": "quiz_029",
+    "category": "Cấu trúc kinh điển",
+    "hook_text": "3 giây thử tài! Chọn đáp án nào?",
+    "question_vi": "“Tôi mong muốn gặp bạn.”",
+    "options": [
+      {
+        "key": "A",
+        "text": "I look forward to meet you."
+      },
+      {
+        "key": "B",
+        "text": "I look forward to meeting you."
+      },
+      {
+        "key": "C",
+        "text": "I look forward meeting you."
+      }
+    ],
+    "correct_key": "B",
+    "reveal_text_vi": "Đáp án đúng là B!",
+    "reveal_text_en": "I look forward to meeting you.",
+    "explanation": {
+      "title": "BẪY KINH ĐIỂN: LOOK FORWARD TO + V-ING",
+      "main_rule": "look forward to + V-ing : mong chờ làm gì",
+      "trap_note": "'To' là giới từ nên sau đó bắt buộc dùng V-ing.",
+      "voice_text": "'To' là giới từ nên sau đó bắt buộc dùng V-ing. Vì vậy đáp án đúng là I look forward to meeting you."
+    },
+    "outro_text": "Bạn làm đúng không? Comment đáp án nhé!",
+    "voice_vi": "vi-VN-HoaiMyNeural",
+    "voice_en": "en-US-ChristopherNeural",
+    "bg_query": "city night lights",
+    "caption": "Bẫy ngữ pháp LOOK FORWARD TO + V-ING ai cũng từng sai ít nhất 1 lần! #tienganh #quiz #englishquiz",
+    "hashtags": "#tienganh #learnontiktok #englishquiz #nguphaptienganh #hoctienganh"
+  },
+  {
+    "id": "quiz_030",
+    "category": "Cấu trúc kinh điển",
+    "hook_text": "3 giây thử tài! Chọn đáp án nào?",
+    "question_vi": "“Anh ấy thành công trong việc giải quyết vấn đề.”",
+    "options": [
+      {
+        "key": "A",
+        "text": "He succeeded in solve the problem."
+      },
+      {
+        "key": "B",
+        "text": "He succeeded in solving the problem."
+      },
+      {
+        "key": "C",
+        "text": "He succeeded to solving the problem."
+      }
+    ],
+    "correct_key": "B",
+    "reveal_text_vi": "Đáp án đúng là B!",
+    "reveal_text_en": "He succeeded in solving the problem.",
+    "explanation": {
+      "title": "BẪY KINH ĐIỂN: SUCCEED IN + V-ING",
+      "main_rule": "succeed in + V-ing : thành công trong việc làm gì",
+      "trap_note": "In là giới từ nên sau đó dùng V-ing.",
+      "voice_text": "In là giới từ nên sau đó dùng V-ing. Vì vậy đáp án đúng là He succeeded in solving the problem."
+    },
+    "outro_text": "Bạn làm đúng không? Comment đáp án nhé!",
+    "voice_vi": "vi-VN-HoaiMyNeural",
+    "voice_en": "en-US-ChristopherNeural",
+    "bg_query": "modern office laptop",
+    "caption": "Bẫy ngữ pháp SUCCEED IN + V-ING ai cũng từng sai ít nhất 1 lần! #tienganh #quiz #englishquiz",
+    "hashtags": "#tienganh #learnontiktok #englishquiz #nguphaptienganh #hoctienganh"
+  },
+  {
+    "id": "quiz_031",
+    "category": "Cấu trúc kinh điển",
+    "hook_text": "3 giây thử tài! Chọn đáp án nào?",
+    "question_vi": "“Cô ấy xin lỗi vì đã đến muộn.”",
+    "options": [
+      {
+        "key": "A",
+        "text": "She apologized for be late."
+      },
+      {
+        "key": "B",
+        "text": "She apologized for being late."
+      },
+      {
+        "key": "C",
+        "text": "She apologized to being late."
+      }
+    ],
+    "correct_key": "B",
+    "reveal_text_vi": "Đáp án đúng là B!",
+    "reveal_text_en": "She apologized for being late.",
+    "explanation": {
+      "title": "BẪY KINH ĐIỂN: APOLOGIZE FOR + V-ING",
+      "main_rule": "apologize for + V-ing : xin lỗi vì đã làm gì",
+      "trap_note": "For là giới từ nên động từ sau đó dùng V-ing.",
+      "voice_text": "For là giới từ nên động từ sau đó dùng V-ing. Vì vậy đáp án đúng là She apologized for being late."
+    },
+    "outro_text": "Bạn làm đúng không? Comment đáp án nhé!",
+    "voice_vi": "vi-VN-HoaiMyNeural",
+    "voice_en": "en-US-ChristopherNeural",
+    "bg_query": "cozy cafe",
+    "caption": "Bẫy ngữ pháp APOLOGIZE FOR + V-ING ai cũng từng sai ít nhất 1 lần! #tienganh #quiz #englishquiz",
+    "hashtags": "#tienganh #learnontiktok #englishquiz #nguphaptienganh #hoctienganh"
+  },
+  {
+    "id": "quiz_032",
+    "category": "Cấu trúc kinh điển",
+    "hook_text": "3 giây thử tài! Chọn đáp án nào?",
+    "question_vi": "“Tôi cảm thấy muốn đi ra ngoài.”",
+    "options": [
+      {
+        "key": "A",
+        "text": "I feel like go out."
+      },
+      {
+        "key": "B",
+        "text": "I feel like going out."
+      },
+      {
+        "key": "C",
+        "text": "I feel like to go out."
+      }
+    ],
+    "correct_key": "B",
+    "reveal_text_vi": "Đáp án đúng là B!",
+    "reveal_text_en": "I feel like going out.",
+    "explanation": {
+      "title": "BẪY KINH ĐIỂN: FEEL LIKE + V-ING",
+      "main_rule": "feel like + V-ing : cảm thấy muốn làm gì",
+      "trap_note": "Like trong cấu trúc này là giới từ nên dùng V-ing.",
+      "voice_text": "Like trong cấu trúc này là giới từ nên dùng V-ing. Vì vậy đáp án đúng là I feel like going out."
+    },
+    "outro_text": "Bạn làm đúng không? Comment đáp án nhé!",
+    "voice_vi": "vi-VN-HoaiMyNeural",
+    "voice_en": "en-US-ChristopherNeural",
+    "bg_query": "beach sunset",
+    "caption": "Bẫy ngữ pháp FEEL LIKE + V-ING ai cũng từng sai ít nhất 1 lần! #tienganh #quiz #englishquiz",
+    "hashtags": "#tienganh #learnontiktok #englishquiz #nguphaptienganh #hoctienganh"
+  },
+  {
+    "id": "quiz_033",
+    "category": "Cấu trúc kinh điển",
+    "hook_text": "3 giây thử tài! Chọn đáp án nào?",
+    "question_vi": "“Cô ấy bận chuẩn bị bài thuyết trình.”",
+    "options": [
+      {
+        "key": "A",
+        "text": "She's busy prepare the presentation."
+      },
+      {
+        "key": "B",
+        "text": "She's busy preparing the presentation."
+      },
+      {
+        "key": "C",
+        "text": "She's busy to prepare the presentation."
+      }
+    ],
+    "correct_key": "B",
+    "reveal_text_vi": "Đáp án đúng là B!",
+    "reveal_text_en": "She's busy preparing the presentation.",
+    "explanation": {
+      "title": "BẪY KINH ĐIỂN: BE BUSY + V-ING",
+      "main_rule": "be busy + V-ing : bận làm gì",
+      "trap_note": "Sau busy khi diễn tả hành động đang bận thực hiện dùng V-ing.",
+      "voice_text": "Sau busy khi diễn tả hành động đang bận thực hiện dùng V-ing. Vì vậy đáp án đúng là She's busy preparing the presentation."
+    },
+    "outro_text": "Bạn làm đúng không? Comment đáp án nhé!",
+    "voice_vi": "vi-VN-HoaiMyNeural",
+    "voice_en": "en-US-ChristopherNeural",
+    "bg_query": "library books",
+    "caption": "Bẫy ngữ pháp BE BUSY + V-ING ai cũng từng sai ít nhất 1 lần! #tienganh #quiz #englishquiz",
+    "hashtags": "#tienganh #learnontiktok #englishquiz #nguphaptienganh #hoctienganh"
+  },
+  {
+    "id": "quiz_034",
+    "category": "Cấu trúc kinh điển",
+    "hook_text": "3 giây thử tài! Chọn đáp án nào?",
+    "question_vi": "“Anh ấy dành hai giờ học tiếng Anh.”",
+    "options": [
+      {
+        "key": "A",
+        "text": "He spends two hours to study English."
+      },
+      {
+        "key": "B",
+        "text": "He spends two hours studying English."
+      },
+      {
+        "key": "C",
+        "text": "He spends two hours study English."
+      }
+    ],
+    "correct_key": "B",
+    "reveal_text_vi": "Đáp án đúng là B!",
+    "reveal_text_en": "He spends two hours studying English.",
+    "explanation": {
+      "title": "BẪY KINH ĐIỂN: SPEND TIME + V-ING",
+      "main_rule": "spend + thời gian + V-ing : dành thời gian làm gì",
+      "trap_note": "Cấu trúc chuẩn là spend + time + V-ing.",
+      "voice_text": "Cấu trúc chuẩn là spend + time + V-ing. Vì vậy đáp án đúng là He spends two hours studying English."
+    },
+    "outro_text": "Bạn làm đúng không? Comment đáp án nhé!",
+    "voice_vi": "vi-VN-HoaiMyNeural",
+    "voice_en": "en-US-ChristopherNeural",
+    "bg_query": "sunset airport travel",
+    "caption": "Bẫy ngữ pháp SPEND TIME + V-ING ai cũng từng sai ít nhất 1 lần! #tienganh #quiz #englishquiz",
+    "hashtags": "#tienganh #learnontiktok #englishquiz #nguphaptienganh #hoctienganh"
+  },
+  {
+    "id": "quiz_035",
+    "category": "Cấu trúc kinh điển",
+    "hook_text": "3 giây thử tài! Chọn đáp án nào?",
+    "question_vi": "“Tôi mất 20 phút để đi làm.”",
+    "options": [
+      {
+        "key": "A",
+        "text": "It takes me 20 minutes going to work."
+      },
+      {
+        "key": "B",
+        "text": "It takes me 20 minutes to get to work."
+      },
+      {
+        "key": "C",
+        "text": "It takes me 20 minutes get to work."
+      }
+    ],
+    "correct_key": "B",
+    "reveal_text_vi": "Đáp án đúng là B!",
+    "reveal_text_en": "It takes me 20 minutes to get to work.",
+    "explanation": {
+      "title": "BẪY KINH ĐIỂN: IT TAKES + O + TIME + TO-V",
+      "main_rule": "It takes + người + thời gian + to V : mất bao lâu để làm gì",
+      "trap_note": "Sau khoảng thời gian trong cấu trúc này dùng to V.",
+      "voice_text": "Sau khoảng thời gian trong cấu trúc này dùng to V. Vì vậy đáp án đúng là It takes me 20 minutes to get to work."
+    },
+    "outro_text": "Bạn làm đúng không? Comment đáp án nhé!",
+    "voice_vi": "vi-VN-HoaiMyNeural",
+    "voice_en": "en-US-ChristopherNeural",
+    "bg_query": "coffee study desk",
+    "caption": "Bẫy ngữ pháp IT TAKES + O + TIME + TO-V ai cũng từng sai ít nhất 1 lần! #tienganh #quiz #englishquiz",
+    "hashtags": "#tienganh #learnontiktok #englishquiz #nguphaptienganh #hoctienganh"
+  },
+  {
+    "id": "quiz_036",
+    "category": "Cấu trúc kinh điển",
+    "hook_text": "3 giây thử tài! Chọn đáp án nào?",
+    "question_vi": "“Tôi quá mệt để làm bài tập.”",
+    "options": [
+      {
+        "key": "A",
+        "text": "I'm too tired doing my homework."
+      },
+      {
+        "key": "B",
+        "text": "I'm too tired to do my homework."
+      },
+      {
+        "key": "C",
+        "text": "I'm too tired do my homework."
+      }
+    ],
+    "correct_key": "B",
+    "reveal_text_vi": "Đáp án đúng là B!",
+    "reveal_text_en": "I'm too tired to do my homework.",
+    "explanation": {
+      "title": "BẪY KINH ĐIỂN: TOO + ADJ + TO-V",
+      "main_rule": "too + tính từ + to V : quá... để làm gì",
+      "trap_note": "Cấu trúc too + adjective + to V diễn tả mức độ quá... nên không thể.",
+      "voice_text": "Cấu trúc too + adjective + to V diễn tả mức độ quá... nên không thể. Vì vậy đáp án đúng là I'm too tired to do my homework."
+    },
+    "outro_text": "Bạn làm đúng không? Comment đáp án nhé!",
+    "voice_vi": "vi-VN-HoaiMyNeural",
+    "voice_en": "en-US-ChristopherNeural",
+    "bg_query": "student studying english",
+    "caption": "Bẫy ngữ pháp TOO + ADJ + TO-V ai cũng từng sai ít nhất 1 lần! #tienganh #quiz #englishquiz",
+    "hashtags": "#tienganh #learnontiktok #englishquiz #nguphaptienganh #hoctienganh"
+  },
+  {
+    "id": "quiz_037",
+    "category": "Cấu trúc kinh điển",
+    "hook_text": "3 giây thử tài! Chọn đáp án nào?",
+    "question_vi": "“Cô ấy đủ thông minh để giải quyết vấn đề.”",
+    "options": [
+      {
+        "key": "A",
+        "text": "She's smart enough solve the problem."
+      },
+      {
+        "key": "B",
+        "text": "She's smart enough to solve the problem."
+      },
+      {
+        "key": "C",
+        "text": "She's enough smart to solve the problem."
+      }
+    ],
+    "correct_key": "B",
+    "reveal_text_vi": "Đáp án đúng là B!",
+    "reveal_text_en": "She's smart enough to solve the problem.",
+    "explanation": {
+      "title": "BẪY KINH ĐIỂN: ADJ + ENOUGH + TO-V",
+      "main_rule": "tính từ + enough + to V : đủ... để làm gì",
+      "trap_note": "Enough đứng sau tính từ và trước to V trong cấu trúc này.",
+      "voice_text": "Enough đứng sau tính từ và trước to V trong cấu trúc này. Vì vậy đáp án đúng là She's smart enough to solve the problem."
+    },
+    "outro_text": "Bạn làm đúng không? Comment đáp án nhé!",
+    "voice_vi": "vi-VN-HoaiMyNeural",
+    "voice_en": "en-US-ChristopherNeural",
+    "bg_query": "library books",
+    "caption": "Bẫy ngữ pháp ADJ + ENOUGH + TO-V ai cũng từng sai ít nhất 1 lần! #tienganh #quiz #englishquiz",
+    "hashtags": "#tienganh #learnontiktok #englishquiz #nguphaptienganh #hoctienganh"
+  },
+  {
+    "id": "quiz_038",
+    "category": "Cấu trúc kinh điển",
+    "hook_text": "3 giây thử tài! Chọn đáp án nào?",
+    "question_vi": "“Tôi không đủ tiền để mua nó.”",
+    "options": [
+      {
+        "key": "A",
+        "text": "I don't have enough money to buy it."
+      },
+      {
+        "key": "B",
+        "text": "I don't have money enough buying it."
+      },
+      {
+        "key": "C",
+        "text": "I don't have enough money buying it."
+      }
+    ],
+    "correct_key": "A",
+    "reveal_text_vi": "Đáp án đúng là A!",
+    "reveal_text_en": "I don't have enough money to buy it.",
+    "explanation": {
+      "title": "BẪY KINH ĐIỂN: ENOUGH + NOUN + TO-V",
+      "main_rule": "enough + danh từ + to V : đủ cái gì để làm gì",
+      "trap_note": "Enough đứng trước danh từ, sau đó có thể dùng to V để chỉ mục đích/kết quả.",
+      "voice_text": "Enough đứng trước danh từ, sau đó có thể dùng to V để chỉ mục đích/kết quả. Vì vậy đáp án đúng là I don't have enough money to buy it."
+    },
+    "outro_text": "Bạn làm đúng không? Comment đáp án nhé!",
+    "voice_vi": "vi-VN-HoaiMyNeural",
+    "voice_en": "en-US-ChristopherNeural",
+    "bg_query": "sunset airport travel",
+    "caption": "Bẫy ngữ pháp ENOUGH + NOUN + TO-V ai cũng từng sai ít nhất 1 lần! #tienganh #quiz #englishquiz",
+    "hashtags": "#tienganh #learnontiktok #englishquiz #nguphaptienganh #hoctienganh"
+  },
+  {
+    "id": "quiz_039",
+    "category": "Cấu trúc kinh điển",
+    "hook_text": "3 giây thử tài! Chọn đáp án nào?",
+    "question_vi": "“Càng học nhiều, tôi càng tiến bộ.”",
+    "options": [
+      {
+        "key": "A",
+        "text": "The more I study, the better I get."
+      },
+      {
+        "key": "B",
+        "text": "The more I study, the best I get."
+      },
+      {
+        "key": "C",
+        "text": "More I study, better I get."
+      }
+    ],
+    "correct_key": "A",
+    "reveal_text_vi": "Đáp án đúng là A!",
+    "reveal_text_en": "The more I study, the better I get.",
+    "explanation": {
+      "title": "BẪY KINH ĐIỂN: THE + COMPARATIVE, THE + COMPARATIVE",
+      "main_rule": "càng... càng...",
+      "trap_note": "Dùng the + so sánh hơn ở cả hai vế.",
+      "voice_text": "Dùng the + so sánh hơn ở cả hai vế. Vì vậy đáp án đúng là The more I study, the better I get."
+    },
+    "outro_text": "Bạn làm đúng không? Comment đáp án nhé!",
+    "voice_vi": "vi-VN-HoaiMyNeural",
+    "voice_en": "en-US-ChristopherNeural",
+    "bg_query": "sunset airport travel",
+    "caption": "Bẫy ngữ pháp THE + COMPARATIVE, THE + COMPARATIVE ai cũng từng sai ít nhất 1 lần! #tienganh #quiz #englishquiz",
+    "hashtags": "#tienganh #learnontiktok #englishquiz #nguphaptienganh #hoctienganh"
+  },
+  {
+    "id": "quiz_040",
+    "category": "Cấu trúc kinh điển",
+    "hook_text": "3 giây thử tài! Chọn đáp án nào?",
+    "question_vi": "“Nếu tôi là bạn, tôi sẽ nhận công việc đó.”",
+    "options": [
+      {
+        "key": "A",
+        "text": "If I am you, I would take the job."
+      },
+      {
+        "key": "B",
+        "text": "If I were you, I would take the job."
+      },
+      {
+        "key": "C",
+        "text": "If I was you, I will take the job."
+      }
+    ],
+    "correct_key": "B",
+    "reveal_text_vi": "Đáp án đúng là B!",
+    "reveal_text_en": "If I were you, I would take the job.",
+    "explanation": {
+      "title": "BẪY KINH ĐIỂN: SECOND CONDITIONAL",
+      "main_rule": "If + S + were, S + would + V : giả định trái hiện tại",
+      "trap_note": "Trong lời khuyên giả định, 'If I were you' là cấu trúc chuẩn.",
+      "voice_text": "Trong lời khuyên giả định, 'If I were you' là cấu trúc chuẩn. Vì vậy đáp án đúng là If I were you, I would take the job."
+    },
+    "outro_text": "Bạn làm đúng không? Comment đáp án nhé!",
+    "voice_vi": "vi-VN-HoaiMyNeural",
+    "voice_en": "en-US-ChristopherNeural",
+    "bg_query": "city night lights",
+    "caption": "Bẫy ngữ pháp SECOND CONDITIONAL ai cũng từng sai ít nhất 1 lần! #tienganh #quiz #englishquiz",
+    "hashtags": "#tienganh #learnontiktok #englishquiz #nguphaptienganh #hoctienganh"
+  },
+  {
+    "id": "quiz_041",
+    "category": "Cấu trúc kinh điển",
+    "hook_text": "3 giây thử tài! Chọn đáp án nào?",
+    "question_vi": "“Nếu tôi biết, tôi đã nói với bạn.”",
+    "options": [
+      {
+        "key": "A",
+        "text": "If I knew, I would tell you."
+      },
+      {
+        "key": "B",
+        "text": "If I had known, I would have told you."
+      },
+      {
+        "key": "C",
+        "text": "If I have known, I would tell you."
+      }
+    ],
+    "correct_key": "B",
+    "reveal_text_vi": "Đáp án đúng là B!",
+    "reveal_text_en": "If I had known, I would have told you.",
+    "explanation": {
+      "title": "BẪY KINH ĐIỂN: THIRD CONDITIONAL",
+      "main_rule": "If + had + V3, would have + V3 : điều kiện trái quá khứ",
+      "trap_note": "Điều kiện loại 3 nói về một việc đã không xảy ra trong quá khứ.",
+      "voice_text": "Điều kiện loại 3 nói về một việc đã không xảy ra trong quá khứ. Vì vậy đáp án đúng là If I had known, I would have told you."
+    },
+    "outro_text": "Bạn làm đúng không? Comment đáp án nhé!",
+    "voice_vi": "vi-VN-HoaiMyNeural",
+    "voice_en": "en-US-ChristopherNeural",
+    "bg_query": "sunset airport travel",
+    "caption": "Bẫy ngữ pháp THIRD CONDITIONAL ai cũng từng sai ít nhất 1 lần! #tienganh #quiz #englishquiz",
+    "hashtags": "#tienganh #learnontiktok #englishquiz #nguphaptienganh #hoctienganh"
+  },
+  {
+    "id": "quiz_042",
+    "category": "Cấu trúc kinh điển",
+    "hook_text": "3 giây thử tài! Chọn đáp án nào?",
+    "question_vi": "“Tôi ước mình cao hơn.”",
+    "options": [
+      {
+        "key": "A",
+        "text": "I wish I am taller."
+      },
+      {
+        "key": "B",
+        "text": "I wish I were taller."
+      },
+      {
+        "key": "C",
+        "text": "I wish I will be taller."
+      }
+    ],
+    "correct_key": "B",
+    "reveal_text_vi": "Đáp án đúng là B!",
+    "reveal_text_en": "I wish I were taller.",
+    "explanation": {
+      "title": "BẪY KINH ĐIỂN: WISH + PAST",
+      "main_rule": "wish + quá khứ : ước trái với hiện tại",
+      "trap_note": "Sau wish để nói điều trái hiện tại thường dùng quá khứ; với be, dùng were.",
+      "voice_text": "Sau wish để nói điều trái hiện tại thường dùng quá khứ; với be, dùng were. Vì vậy đáp án đúng là I wish I were taller."
+    },
+    "outro_text": "Bạn làm đúng không? Comment đáp án nhé!",
+    "voice_vi": "vi-VN-HoaiMyNeural",
+    "voice_en": "en-US-ChristopherNeural",
+    "bg_query": "modern office laptop",
+    "caption": "Bẫy ngữ pháp WISH + PAST ai cũng từng sai ít nhất 1 lần! #tienganh #quiz #englishquiz",
+    "hashtags": "#tienganh #learnontiktok #englishquiz #nguphaptienganh #hoctienganh"
+  },
+  {
+    "id": "quiz_043",
+    "category": "Cấu trúc kinh điển",
+    "hook_text": "3 giây thử tài! Chọn đáp án nào?",
+    "question_vi": "“Ước gì tôi đã học chăm hơn.”",
+    "options": [
+      {
+        "key": "A",
+        "text": "I wish I studied harder."
+      },
+      {
+        "key": "B",
+        "text": "I wish I had studied harder."
+      },
+      {
+        "key": "C",
+        "text": "I wish I have studied harder."
+      }
+    ],
+    "correct_key": "B",
+    "reveal_text_vi": "Đáp án đúng là B!",
+    "reveal_text_en": "I wish I had studied harder.",
+    "explanation": {
+      "title": "BẪY KINH ĐIỂN: WISH + PAST PERFECT",
+      "main_rule": "wish + had + V3 : tiếc nuối về quá khứ",
+      "trap_note": "Wish + past perfect dùng để nói tiếc nuối về một việc đã xảy ra/không xảy ra.",
+      "voice_text": "Wish + past perfect dùng để nói tiếc nuối về một việc đã xảy ra/không xảy ra. Vì vậy đáp án đúng là I wish I had studied harder."
+    },
+    "outro_text": "Bạn làm đúng không? Comment đáp án nhé!",
+    "voice_vi": "vi-VN-HoaiMyNeural",
+    "voice_en": "en-US-ChristopherNeural",
+    "bg_query": "rainy window",
+    "caption": "Bẫy ngữ pháp WISH + PAST PERFECT ai cũng từng sai ít nhất 1 lần! #tienganh #quiz #englishquiz",
+    "hashtags": "#tienganh #learnontiktok #englishquiz #nguphaptienganh #hoctienganh"
+  },
+  {
+    "id": "quiz_044",
+    "category": "Cấu trúc kinh điển",
+    "hook_text": "3 giây thử tài! Chọn đáp án nào?",
+    "question_vi": "“Cô ấy bảo tôi rằng cô ấy bận.”",
+    "options": [
+      {
+        "key": "A",
+        "text": "She told me she is busy."
+      },
+      {
+        "key": "B",
+        "text": "She told me she was busy."
+      },
+      {
+        "key": "C",
+        "text": "She said me she was busy."
+      }
+    ],
+    "correct_key": "B",
+    "reveal_text_vi": "Đáp án đúng là B!",
+    "reveal_text_en": "She told me she was busy.",
+    "explanation": {
+      "title": "BẪY KINH ĐIỂN: TELL + O + CLAUSE",
+      "main_rule": "tell + người + mệnh đề : nói với ai rằng...",
+      "trap_note": "Tell cần có tân ngữ người nghe: tell me, tell him, tell us...",
+      "voice_text": "Tell cần có tân ngữ người nghe: tell me, tell him, tell us... Vì vậy đáp án đúng là She told me she was busy."
+    },
+    "outro_text": "Bạn làm đúng không? Comment đáp án nhé!",
+    "voice_vi": "vi-VN-HoaiMyNeural",
+    "voice_en": "en-US-ChristopherNeural",
+    "bg_query": "beach sunset",
+    "caption": "Bẫy ngữ pháp TELL + O + CLAUSE ai cũng từng sai ít nhất 1 lần! #tienganh #quiz #englishquiz",
+    "hashtags": "#tienganh #learnontiktok #englishquiz #nguphaptienganh #hoctienganh"
+  },
+  {
+    "id": "quiz_045",
+    "category": "Cấu trúc kinh điển",
+    "hook_text": "3 giây thử tài! Chọn đáp án nào?",
+    "question_vi": "“Anh ấy nói với tôi rằng anh ấy mệt.”",
+    "options": [
+      {
+        "key": "A",
+        "text": "He said me that he was tired."
+      },
+      {
+        "key": "B",
+        "text": "He told me that he was tired."
+      },
+      {
+        "key": "C",
+        "text": "He told that he was tired."
+      }
+    ],
+    "correct_key": "B",
+    "reveal_text_vi": "Đáp án đúng là B!",
+    "reveal_text_en": "He told me that he was tired.",
+    "explanation": {
+      "title": "BẪY KINH ĐIỂN: TELL + O",
+      "main_rule": "tell + someone : nói với ai",
+      "trap_note": "Không dùng 'say someone'; với người nghe, dùng tell someone.",
+      "voice_text": "Không dùng 'say someone'; với người nghe, dùng tell someone. Vì vậy đáp án đúng là He told me that he was tired."
+    },
+    "outro_text": "Bạn làm đúng không? Comment đáp án nhé!",
+    "voice_vi": "vi-VN-HoaiMyNeural",
+    "voice_en": "en-US-ChristopherNeural",
+    "bg_query": "coffee study desk",
+    "caption": "Bẫy ngữ pháp TELL + O ai cũng từng sai ít nhất 1 lần! #tienganh #quiz #englishquiz",
+    "hashtags": "#tienganh #learnontiktok #englishquiz #nguphaptienganh #hoctienganh"
+  },
+  {
+    "id": "quiz_046",
+    "category": "Cấu trúc kinh điển",
+    "hook_text": "3 giây thử tài! Chọn đáp án nào?",
+    "question_vi": "“Cô ấy nói rằng cô ấy sẽ đến.”",
+    "options": [
+      {
+        "key": "A",
+        "text": "She told that she would come."
+      },
+      {
+        "key": "B",
+        "text": "She said that she would come."
+      },
+      {
+        "key": "C",
+        "text": "She said me that she would come."
+      }
+    ],
+    "correct_key": "B",
+    "reveal_text_vi": "Đáp án đúng là B!",
+    "reveal_text_en": "She said that she would come.",
+    "explanation": {
+      "title": "BẪY KINH ĐIỂN: SAY + CLAUSE",
+      "main_rule": "say + that + mệnh đề : nói rằng",
+      "trap_note": "Say có thể đi trực tiếp với mệnh đề; không dùng say + người nếu không có to.",
+      "voice_text": "Say có thể đi trực tiếp với mệnh đề; không dùng say + người nếu không có to. Vì vậy đáp án đúng là She said that she would come."
+    },
+    "outro_text": "Bạn làm đúng không? Comment đáp án nhé!",
+    "voice_vi": "vi-VN-HoaiMyNeural",
+    "voice_en": "en-US-ChristopherNeural",
+    "bg_query": "cozy cafe",
+    "caption": "Bẫy ngữ pháp SAY + CLAUSE ai cũng từng sai ít nhất 1 lần! #tienganh #quiz #englishquiz",
+    "hashtags": "#tienganh #learnontiktok #englishquiz #nguphaptienganh #hoctienganh"
+  },
+  {
+    "id": "quiz_047",
+    "category": "Cấu trúc kinh điển",
+    "hook_text": "3 giây thử tài! Chọn đáp án nào?",
+    "question_vi": "“Tôi đã làm bài tập.”",
+    "options": [
+      {
+        "key": "A",
+        "text": "I have done my homework."
+      },
+      {
+        "key": "B",
+        "text": "I have did my homework."
+      },
+      {
+        "key": "C",
+        "text": "I has done my homework."
+      }
+    ],
+    "correct_key": "A",
+    "reveal_text_vi": "Đáp án đúng là A!",
+    "reveal_text_en": "I have done my homework.",
+    "explanation": {
+      "title": "BẪY KINH ĐIỂN: HAVE/HAS + V3",
+      "main_rule": "hiện tại hoàn thành : have/has + V3",
+      "trap_note": "Sau have/has trong hiện tại hoàn thành phải dùng quá khứ phân từ V3.",
+      "voice_text": "Sau have/has trong hiện tại hoàn thành phải dùng quá khứ phân từ V3. Vì vậy đáp án đúng là I have done my homework."
+    },
+    "outro_text": "Bạn làm đúng không? Comment đáp án nhé!",
+    "voice_vi": "vi-VN-HoaiMyNeural",
+    "voice_en": "en-US-ChristopherNeural",
+    "bg_query": "rainy window",
+    "caption": "Bẫy ngữ pháp HAVE/HAS + V3 ai cũng từng sai ít nhất 1 lần! #tienganh #quiz #englishquiz",
+    "hashtags": "#tienganh #learnontiktok #englishquiz #nguphaptienganh #hoctienganh"
+  },
+  {
+    "id": "quiz_048",
+    "category": "Cấu trúc kinh điển",
+    "hook_text": "3 giây thử tài! Chọn đáp án nào?",
+    "question_vi": "“Cô ấy đã sống ở đây được 5 năm.”",
+    "options": [
+      {
+        "key": "A",
+        "text": "She has lived here for five years."
+      },
+      {
+        "key": "B",
+        "text": "She lived here since five years."
+      },
+      {
+        "key": "C",
+        "text": "She has live here for five years."
+      }
+    ],
+    "correct_key": "A",
+    "reveal_text_vi": "Đáp án đúng là A!",
+    "reveal_text_en": "She has lived here for five years.",
+    "explanation": {
+      "title": "BẪY KINH ĐIỂN: PRESENT PERFECT + FOR",
+      "main_rule": "have/has + V3 + for + khoảng thời gian",
+      "trap_note": "For đi với khoảng thời gian: for five years, for two hours...",
+      "voice_text": "For đi với khoảng thời gian: for five years, for two hours... Vì vậy đáp án đúng là She has lived here for five years."
+    },
+    "outro_text": "Bạn làm đúng không? Comment đáp án nhé!",
+    "voice_vi": "vi-VN-HoaiMyNeural",
+    "voice_en": "en-US-ChristopherNeural",
+    "bg_query": "coffee study desk",
+    "caption": "Bẫy ngữ pháp PRESENT PERFECT + FOR ai cũng từng sai ít nhất 1 lần! #tienganh #quiz #englishquiz",
+    "hashtags": "#tienganh #learnontiktok #englishquiz #nguphaptienganh #hoctienganh"
+  },
+  {
+    "id": "quiz_049",
+    "category": "Cấu trúc kinh điển",
+    "hook_text": "3 giây thử tài! Chọn đáp án nào?",
+    "question_vi": "“Tôi đã sống ở đây từ năm 2020.”",
+    "options": [
+      {
+        "key": "A",
+        "text": "I have lived here since 2020."
+      },
+      {
+        "key": "B",
+        "text": "I have lived here for 2020."
+      },
+      {
+        "key": "C",
+        "text": "I live here since 2020."
+      }
+    ],
+    "correct_key": "A",
+    "reveal_text_vi": "Đáp án đúng là A!",
+    "reveal_text_en": "I have lived here since 2020.",
+    "explanation": {
+      "title": "BẪY KINH ĐIỂN: PRESENT PERFECT + SINCE",
+      "main_rule": "have/has + V3 + since + mốc thời gian",
+      "trap_note": "Since đi với một mốc thời gian bắt đầu.",
+      "voice_text": "Since đi với một mốc thời gian bắt đầu. Vì vậy đáp án đúng là I have lived here since 2020."
+    },
+    "outro_text": "Bạn làm đúng không? Comment đáp án nhé!",
+    "voice_vi": "vi-VN-HoaiMyNeural",
+    "voice_en": "en-US-ChristopherNeural",
+    "bg_query": "rainy window",
+    "caption": "Bẫy ngữ pháp PRESENT PERFECT + SINCE ai cũng từng sai ít nhất 1 lần! #tienganh #quiz #englishquiz",
+    "hashtags": "#tienganh #learnontiktok #englishquiz #nguphaptienganh #hoctienganh"
+  },
+  {
+    "id": "quiz_050",
+    "category": "Cấu trúc kinh điển",
+    "hook_text": "3 giây thử tài! Chọn đáp án nào?",
+    "question_vi": "“Tôi đã từng đến Nhật Bản.”",
+    "options": [
+      {
+        "key": "A",
+        "text": "I have ever been to Japan."
+      },
+      {
+        "key": "B",
+        "text": "I have never been to Japan."
+      },
+      {
+        "key": "C",
+        "text": "I have been to Japan."
+      }
+    ],
+    "correct_key": "C",
+    "reveal_text_vi": "Đáp án đúng là C!",
+    "reveal_text_en": "I have been to Japan.",
+    "explanation": {
+      "title": "BẪY KINH ĐIỂN: HAVE BEEN TO",
+      "main_rule": "have been to + place : đã từng đến một nơi",
+      "trap_note": "Have been to diễn tả trải nghiệm đã từng đến một địa điểm.",
+      "voice_text": "Have been to diễn tả trải nghiệm đã từng đến một địa điểm. Vì vậy đáp án đúng là I have been to Japan."
+    },
+    "outro_text": "Bạn làm đúng không? Comment đáp án nhé!",
+    "voice_vi": "vi-VN-HoaiMyNeural",
+    "voice_en": "en-US-ChristopherNeural",
+    "bg_query": "coffee study desk",
+    "caption": "Bẫy ngữ pháp HAVE BEEN TO ai cũng từng sai ít nhất 1 lần! #tienganh #quiz #englishquiz",
+    "hashtags": "#tienganh #learnontiktok #englishquiz #nguphaptienganh #hoctienganh"
+  },
+  {
+    "id": "quiz_051",
+    "category": "Cấu trúc kinh điển",
+    "hook_text": "3 giây thử tài! Chọn đáp án nào?",
+    "question_vi": "“Tôi chưa bao giờ ăn món này.”",
+    "options": [
+      {
+        "key": "A",
+        "text": "I have never eaten this dish."
+      },
+      {
+        "key": "B",
+        "text": "I never have ate this dish."
+      },
+      {
+        "key": "C",
+        "text": "I have never eat this dish."
+      }
+    ],
+    "correct_key": "A",
+    "reveal_text_vi": "Đáp án đúng là A!",
+    "reveal_text_en": "I have never eaten this dish.",
+    "explanation": {
+      "title": "BẪY KINH ĐIỂN: HAVE NEVER + V3",
+      "main_rule": "have never + V3 : chưa bao giờ làm gì",
+      "trap_note": "Never thường đứng sau have/has và trước V3.",
+      "voice_text": "Never thường đứng sau have/has và trước V3. Vì vậy đáp án đúng là I have never eaten this dish."
+    },
+    "outro_text": "Bạn làm đúng không? Comment đáp án nhé!",
+    "voice_vi": "vi-VN-HoaiMyNeural",
+    "voice_en": "en-US-ChristopherNeural",
+    "bg_query": "student studying english",
+    "caption": "Bẫy ngữ pháp HAVE NEVER + V3 ai cũng từng sai ít nhất 1 lần! #tienganh #quiz #englishquiz",
+    "hashtags": "#tienganh #learnontiktok #englishquiz #nguphaptienganh #hoctienganh"
+  },
+  {
+    "id": "quiz_052",
+    "category": "Cấu trúc kinh điển",
+    "hook_text": "3 giây thử tài! Chọn đáp án nào?",
+    "question_vi": "“Bạn có thể giúp tôi không?”",
+    "options": [
+      {
+        "key": "A",
+        "text": "Can you help me?"
+      },
+      {
+        "key": "B",
+        "text": "Can you helping me?"
+      },
+      {
+        "key": "C",
+        "text": "Can you to help me?"
+      }
+    ],
+    "correct_key": "A",
+    "reveal_text_vi": "Đáp án đúng là A!",
+    "reveal_text_en": "Can you help me?",
+    "explanation": {
+      "title": "BẪY KINH ĐIỂN: CAN + V",
+      "main_rule": "can + V : có thể làm gì",
+      "trap_note": "Sau động từ khuyết thiếu can dùng động từ nguyên mẫu không 'to'.",
+      "voice_text": "Sau động từ khuyết thiếu can dùng động từ nguyên mẫu không 'to'. Vì vậy đáp án đúng là Can you help me?."
+    },
+    "outro_text": "Bạn làm đúng không? Comment đáp án nhé!",
+    "voice_vi": "vi-VN-HoaiMyNeural",
+    "voice_en": "en-US-ChristopherNeural",
+    "bg_query": "coffee study desk",
+    "caption": "Bẫy ngữ pháp CAN + V ai cũng từng sai ít nhất 1 lần! #tienganh #quiz #englishquiz",
+    "hashtags": "#tienganh #learnontiktok #englishquiz #nguphaptienganh #hoctienganh"
+  },
+  {
+    "id": "quiz_053",
+    "category": "Cấu trúc kinh điển",
+    "hook_text": "3 giây thử tài! Chọn đáp án nào?",
+    "question_vi": "“Bạn nên nghỉ ngơi.”",
+    "options": [
+      {
+        "key": "A",
+        "text": "You should to rest."
+      },
+      {
+        "key": "B",
+        "text": "You should rest."
+      },
+      {
+        "key": "C",
+        "text": "You should resting."
+      }
+    ],
+    "correct_key": "B",
+    "reveal_text_vi": "Đáp án đúng là B!",
+    "reveal_text_en": "You should rest.",
+    "explanation": {
+      "title": "BẪY KINH ĐIỂN: SHOULD + V",
+      "main_rule": "should + V : nên làm gì",
+      "trap_note": "Sau should dùng động từ nguyên mẫu không 'to'.",
+      "voice_text": "Sau should dùng động từ nguyên mẫu không 'to'. Vì vậy đáp án đúng là You should rest."
+    },
+    "outro_text": "Bạn làm đúng không? Comment đáp án nhé!",
+    "voice_vi": "vi-VN-HoaiMyNeural",
+    "voice_en": "en-US-ChristopherNeural",
+    "bg_query": "coffee study desk",
+    "caption": "Bẫy ngữ pháp SHOULD + V ai cũng từng sai ít nhất 1 lần! #tienganh #quiz #englishquiz",
+    "hashtags": "#tienganh #learnontiktok #englishquiz #nguphaptienganh #hoctienganh"
+  },
+  {
+    "id": "quiz_054",
+    "category": "Cấu trúc kinh điển",
+    "hook_text": "3 giây thử tài! Chọn đáp án nào?",
+    "question_vi": "“Tôi phải đi ngay.”",
+    "options": [
+      {
+        "key": "A",
+        "text": "I must to go now."
+      },
+      {
+        "key": "B",
+        "text": "I must going now."
+      },
+      {
+        "key": "C",
+        "text": "I must go now."
+      }
+    ],
+    "correct_key": "C",
+    "reveal_text_vi": "Đáp án đúng là C!",
+    "reveal_text_en": "I must go now.",
+    "explanation": {
+      "title": "BẪY KINH ĐIỂN: MUST + V",
+      "main_rule": "must + V : phải làm gì",
+      "trap_note": "Sau must dùng động từ nguyên mẫu không 'to'.",
+      "voice_text": "Sau must dùng động từ nguyên mẫu không 'to'. Vì vậy đáp án đúng là I must go now."
+    },
+    "outro_text": "Bạn làm đúng không? Comment đáp án nhé!",
+    "voice_vi": "vi-VN-HoaiMyNeural",
+    "voice_en": "en-US-ChristopherNeural",
+    "bg_query": "student studying english",
+    "caption": "Bẫy ngữ pháp MUST + V ai cũng từng sai ít nhất 1 lần! #tienganh #quiz #englishquiz",
+    "hashtags": "#tienganh #learnontiktok #englishquiz #nguphaptienganh #hoctienganh"
+  },
+  {
+    "id": "quiz_055",
+    "category": "Cấu trúc kinh điển",
+    "hook_text": "3 giây thử tài! Chọn đáp án nào?",
+    "question_vi": "“Anh ấy có thể đang ngủ.”",
+    "options": [
+      {
+        "key": "A",
+        "text": "He might be sleeping."
+      },
+      {
+        "key": "B",
+        "text": "He might to be sleeping."
+      },
+      {
+        "key": "C",
+        "text": "He might is sleeping."
+      }
+    ],
+    "correct_key": "A",
+    "reveal_text_vi": "Đáp án đúng là A!",
+    "reveal_text_en": "He might be sleeping.",
+    "explanation": {
+      "title": "BẪY KINH ĐIỂN: MIGHT + V",
+      "main_rule": "might + V : có thể",
+      "trap_note": "Sau might dùng động từ nguyên mẫu.",
+      "voice_text": "Sau might dùng động từ nguyên mẫu. Vì vậy đáp án đúng là He might be sleeping."
+    },
+    "outro_text": "Bạn làm đúng không? Comment đáp án nhé!",
+    "voice_vi": "vi-VN-HoaiMyNeural",
+    "voice_en": "en-US-ChristopherNeural",
+    "bg_query": "sunset airport travel",
+    "caption": "Bẫy ngữ pháp MIGHT + V ai cũng từng sai ít nhất 1 lần! #tienganh #quiz #englishquiz",
+    "hashtags": "#tienganh #learnontiktok #englishquiz #nguphaptienganh #hoctienganh"
+  },
+  {
+    "id": "quiz_056",
+    "category": "Cấu trúc kinh điển",
+    "hook_text": "3 giây thử tài! Chọn đáp án nào?",
+    "question_vi": "“Tôi sẽ gọi cho bạn tối nay.”",
+    "options": [
+      {
+        "key": "A",
+        "text": "I will call you tonight."
+      },
+      {
+        "key": "B",
+        "text": "I will calling you tonight."
+      },
+      {
+        "key": "C",
+        "text": "I will to call you tonight."
+      }
+    ],
+    "correct_key": "A",
+    "reveal_text_vi": "Đáp án đúng là A!",
+    "reveal_text_en": "I will call you tonight.",
+    "explanation": {
+      "title": "BẪY KINH ĐIỂN: WILL + V",
+      "main_rule": "will + V : sẽ làm gì",
+      "trap_note": "Sau will dùng động từ nguyên mẫu không 'to'.",
+      "voice_text": "Sau will dùng động từ nguyên mẫu không 'to'. Vì vậy đáp án đúng là I will call you tonight."
+    },
+    "outro_text": "Bạn làm đúng không? Comment đáp án nhé!",
+    "voice_vi": "vi-VN-HoaiMyNeural",
+    "voice_en": "en-US-ChristopherNeural",
+    "bg_query": "modern office laptop",
+    "caption": "Bẫy ngữ pháp WILL + V ai cũng từng sai ít nhất 1 lần! #tienganh #quiz #englishquiz",
+    "hashtags": "#tienganh #learnontiktok #englishquiz #nguphaptienganh #hoctienganh"
+  },
+  {
+    "id": "quiz_057",
+    "category": "Cấu trúc kinh điển",
+    "hook_text": "3 giây thử tài! Chọn đáp án nào?",
+    "question_vi": "“Tôi đã từng chơi bóng đá khi còn nhỏ.”",
+    "options": [
+      {
+        "key": "A",
+        "text": "I used to play football when I was young."
+      },
+      {
+        "key": "B",
+        "text": "I used to playing football when I was young."
+      },
+      {
+        "key": "C",
+        "text": "I use to play football when I was young."
+      }
+    ],
+    "correct_key": "A",
+    "reveal_text_vi": "Đáp án đúng là A!",
+    "reveal_text_en": "I used to play football when I was young.",
+    "explanation": {
+      "title": "BẪY KINH ĐIỂN: USED TO + V",
+      "main_rule": "used to + V : từng thường làm gì trong quá khứ",
+      "trap_note": "Sau used to dùng động từ nguyên mẫu.",
+      "voice_text": "Sau used to dùng động từ nguyên mẫu. Vì vậy đáp án đúng là I used to play football when I was young."
+    },
+    "outro_text": "Bạn làm đúng không? Comment đáp án nhé!",
+    "voice_vi": "vi-VN-HoaiMyNeural",
+    "voice_en": "en-US-ChristopherNeural",
+    "bg_query": "beach sunset",
+    "caption": "Bẫy ngữ pháp USED TO + V ai cũng từng sai ít nhất 1 lần! #tienganh #quiz #englishquiz",
+    "hashtags": "#tienganh #learnontiktok #englishquiz #nguphaptienganh #hoctienganh"
+  },
+  {
+    "id": "quiz_058",
+    "category": "Cấu trúc kinh điển",
+    "hook_text": "3 giây thử tài! Chọn đáp án nào?",
+    "question_vi": "“Tôi không quen với thời tiết lạnh.”",
+    "options": [
+      {
+        "key": "A",
+        "text": "I'm not used to the cold weather."
+      },
+      {
+        "key": "B",
+        "text": "I'm not use to the cold weather."
+      },
+      {
+        "key": "C",
+        "text": "I'm not used the cold weather."
+      }
+    ],
+    "correct_key": "A",
+    "reveal_text_vi": "Đáp án đúng là A!",
+    "reveal_text_en": "I'm not used to the cold weather.",
+    "explanation": {
+      "title": "BẪY KINH ĐIỂN: BE USED TO + NOUN",
+      "main_rule": "be used to + danh từ : quen với điều gì",
+      "trap_note": "Ở đây to là giới từ nên theo sau là danh từ.",
+      "voice_text": "Ở đây to là giới từ nên theo sau là danh từ. Vì vậy đáp án đúng là I'm not used to the cold weather."
+    },
+    "outro_text": "Bạn làm đúng không? Comment đáp án nhé!",
+    "voice_vi": "vi-VN-HoaiMyNeural",
+    "voice_en": "en-US-ChristopherNeural",
+    "bg_query": "coffee study desk",
+    "caption": "Bẫy ngữ pháp BE USED TO + NOUN ai cũng từng sai ít nhất 1 lần! #tienganh #quiz #englishquiz",
+    "hashtags": "#tienganh #learnontiktok #englishquiz #nguphaptienganh #hoctienganh"
+  },
+  {
+    "id": "quiz_059",
+    "category": "Cấu trúc kinh điển",
+    "hook_text": "3 giây thử tài! Chọn đáp án nào?",
+    "question_vi": "“Cô ấy có một chiếc xe màu đỏ.”",
+    "options": [
+      {
+        "key": "A",
+        "text": "She has a red car."
+      },
+      {
+        "key": "B",
+        "text": "She have a red car."
+      },
+      {
+        "key": "C",
+        "text": "She has red a car."
+      }
+    ],
+    "correct_key": "A",
+    "reveal_text_vi": "Đáp án đúng là A!",
+    "reveal_text_en": "She has a red car.",
+    "explanation": {
+      "title": "BẪY KINH ĐIỂN: HAVE + NOUN",
+      "main_rule": "have + danh từ : có",
+      "trap_note": "Danh từ số ít đếm được cần mạo từ a/an khi phù hợp.",
+      "voice_text": "Danh từ số ít đếm được cần mạo từ a/an khi phù hợp. Vì vậy đáp án đúng là She has a red car."
+    },
+    "outro_text": "Bạn làm đúng không? Comment đáp án nhé!",
+    "voice_vi": "vi-VN-HoaiMyNeural",
+    "voice_en": "en-US-ChristopherNeural",
+    "bg_query": "modern office laptop",
+    "caption": "Bẫy ngữ pháp HAVE + NOUN ai cũng từng sai ít nhất 1 lần! #tienganh #quiz #englishquiz",
+    "hashtags": "#tienganh #learnontiktok #englishquiz #nguphaptienganh #hoctienganh"
+  },
+  {
+    "id": "quiz_060",
+    "category": "Cấu trúc kinh điển",
+    "hook_text": "3 giây thử tài! Chọn đáp án nào?",
+    "question_vi": "“Tôi đã mua một chiếc điện thoại mới.”",
+    "options": [
+      {
+        "key": "A",
+        "text": "I bought new phone."
+      },
+      {
+        "key": "B",
+        "text": "I bought a new phone."
+      },
+      {
+        "key": "C",
+        "text": "I bought an new phone."
+      }
+    ],
+    "correct_key": "B",
+    "reveal_text_vi": "Đáp án đúng là B!",
+    "reveal_text_en": "I bought a new phone.",
+    "explanation": {
+      "title": "BẪY KINH ĐIỂN: A + SINGULAR COUNTABLE NOUN",
+      "main_rule": "a + danh từ số ít bắt đầu bằng phụ âm",
+      "trap_note": "Danh từ đếm được số ít thường cần a/an nếu chưa xác định.",
+      "voice_text": "Danh từ đếm được số ít thường cần a/an nếu chưa xác định. Vì vậy đáp án đúng là I bought a new phone."
+    },
+    "outro_text": "Bạn làm đúng không? Comment đáp án nhé!",
+    "voice_vi": "vi-VN-HoaiMyNeural",
+    "voice_en": "en-US-ChristopherNeural",
+    "bg_query": "library books",
+    "caption": "Bẫy ngữ pháp A + SINGULAR COUNTABLE NOUN ai cũng từng sai ít nhất 1 lần! #tienganh #quiz #englishquiz",
+    "hashtags": "#tienganh #learnontiktok #englishquiz #nguphaptienganh #hoctienganh"
+  },
+  {
+    "id": "quiz_061",
+    "category": "Cấu trúc kinh điển",
+    "hook_text": "3 giây thử tài! Chọn đáp án nào?",
+    "question_vi": "“Cô ấy là một kỹ sư.”",
+    "options": [
+      {
+        "key": "A",
+        "text": "She is engineer."
+      },
+      {
+        "key": "B",
+        "text": "She is an engineer."
+      },
+      {
+        "key": "C",
+        "text": "She is a engineer."
+      }
+    ],
+    "correct_key": "B",
+    "reveal_text_vi": "Đáp án đúng là B!",
+    "reveal_text_en": "She is an engineer.",
+    "explanation": {
+      "title": "BẪY KINH ĐIỂN: AN + VOWEL SOUND",
+      "main_rule": "an + danh từ bắt đầu bằng âm nguyên âm",
+      "trap_note": "Engineer bắt đầu bằng âm nguyên âm nên dùng an.",
+      "voice_text": "Engineer bắt đầu bằng âm nguyên âm nên dùng an. Vì vậy đáp án đúng là She is an engineer."
+    },
+    "outro_text": "Bạn làm đúng không? Comment đáp án nhé!",
+    "voice_vi": "vi-VN-HoaiMyNeural",
+    "voice_en": "en-US-ChristopherNeural",
+    "bg_query": "sunset airport travel",
+    "caption": "Bẫy ngữ pháp AN + VOWEL SOUND ai cũng từng sai ít nhất 1 lần! #tienganh #quiz #englishquiz",
+    "hashtags": "#tienganh #learnontiktok #englishquiz #nguphaptienganh #hoctienganh"
+  },
+  {
+    "id": "quiz_062",
+    "category": "Cấu trúc kinh điển",
+    "hook_text": "3 giây thử tài! Chọn đáp án nào?",
+    "question_vi": "“Tôi đang học tiếng Anh.”",
+    "options": [
+      {
+        "key": "A",
+        "text": "I am study English."
+      },
+      {
+        "key": "B",
+        "text": "I am studying English."
+      },
+      {
+        "key": "C",
+        "text": "I am studied English."
+      }
+    ],
+    "correct_key": "B",
+    "reveal_text_vi": "Đáp án đúng là B!",
+    "reveal_text_en": "I am studying English.",
+    "explanation": {
+      "title": "BẪY KINH ĐIỂN: BE + V-ING",
+      "main_rule": "be + V-ing : đang làm gì",
+      "trap_note": "Thì hiện tại tiếp diễn dùng am/is/are + V-ing.",
+      "voice_text": "Thì hiện tại tiếp diễn dùng am/is/are + V-ing. Vì vậy đáp án đúng là I am studying English."
+    },
+    "outro_text": "Bạn làm đúng không? Comment đáp án nhé!",
+    "voice_vi": "vi-VN-HoaiMyNeural",
+    "voice_en": "en-US-ChristopherNeural",
+    "bg_query": "train station travel",
+    "caption": "Bẫy ngữ pháp BE + V-ING ai cũng từng sai ít nhất 1 lần! #tienganh #quiz #englishquiz",
+    "hashtags": "#tienganh #learnontiktok #englishquiz #nguphaptienganh #hoctienganh"
+  },
+  {
+    "id": "quiz_063",
+    "category": "Cấu trúc kinh điển",
+    "hook_text": "3 giây thử tài! Chọn đáp án nào?",
+    "question_vi": "“Họ đang chơi bóng đá.”",
+    "options": [
+      {
+        "key": "A",
+        "text": "They are playing football."
+      },
+      {
+        "key": "B",
+        "text": "They is playing football."
+      },
+      {
+        "key": "C",
+        "text": "They are play football."
+      }
+    ],
+    "correct_key": "A",
+    "reveal_text_vi": "Đáp án đúng là A!",
+    "reveal_text_en": "They are playing football.",
+    "explanation": {
+      "title": "BẪY KINH ĐIỂN: ARE + V-ING",
+      "main_rule": "are + V-ing : đang làm gì",
+      "trap_note": "Chủ ngữ they đi với are trong hiện tại tiếp diễn.",
+      "voice_text": "Chủ ngữ they đi với are trong hiện tại tiếp diễn. Vì vậy đáp án đúng là They are playing football."
+    },
+    "outro_text": "Bạn làm đúng không? Comment đáp án nhé!",
+    "voice_vi": "vi-VN-HoaiMyNeural",
+    "voice_en": "en-US-ChristopherNeural",
+    "bg_query": "beach sunset",
+    "caption": "Bẫy ngữ pháp ARE + V-ING ai cũng từng sai ít nhất 1 lần! #tienganh #quiz #englishquiz",
+    "hashtags": "#tienganh #learnontiktok #englishquiz #nguphaptienganh #hoctienganh"
+  },
+  {
+    "id": "quiz_064",
+    "category": "Cấu trúc kinh điển",
+    "hook_text": "3 giây thử tài! Chọn đáp án nào?",
+    "question_vi": "“Anh ấy đang làm việc.”",
+    "options": [
+      {
+        "key": "A",
+        "text": "He is work."
+      },
+      {
+        "key": "B",
+        "text": "He is working."
+      },
+      {
+        "key": "C",
+        "text": "He are working."
+      }
+    ],
+    "correct_key": "B",
+    "reveal_text_vi": "Đáp án đúng là B!",
+    "reveal_text_en": "He is working.",
+    "explanation": {
+      "title": "BẪY KINH ĐIỂN: IS + V-ING",
+      "main_rule": "is + V-ing : đang làm gì",
+      "trap_note": "He đi với is + V-ing.",
+      "voice_text": "He đi với is + V-ing. Vì vậy đáp án đúng là He is working."
+    },
+    "outro_text": "Bạn làm đúng không? Comment đáp án nhé!",
+    "voice_vi": "vi-VN-HoaiMyNeural",
+    "voice_en": "en-US-ChristopherNeural",
+    "bg_query": "modern office laptop",
+    "caption": "Bẫy ngữ pháp IS + V-ING ai cũng từng sai ít nhất 1 lần! #tienganh #quiz #englishquiz",
+    "hashtags": "#tienganh #learnontiktok #englishquiz #nguphaptienganh #hoctienganh"
+  },
+  {
+    "id": "quiz_065",
+    "category": "Cấu trúc kinh điển",
+    "hook_text": "3 giây thử tài! Chọn đáp án nào?",
+    "question_vi": "“Tôi thường uống cà phê vào buổi sáng.”",
+    "options": [
+      {
+        "key": "A",
+        "text": "I usually drink coffee in the morning."
+      },
+      {
+        "key": "B",
+        "text": "I usually drinking coffee in the morning."
+      },
+      {
+        "key": "C",
+        "text": "I use usually drink coffee in the morning."
+      }
+    ],
+    "correct_key": "A",
+    "reveal_text_vi": "Đáp án đúng là A!",
+    "reveal_text_en": "I usually drink coffee in the morning.",
+    "explanation": {
+      "title": "BẪY KINH ĐIỂN: USUALLY + V",
+      "main_rule": "usually + động từ : thường",
+      "trap_note": "Trạng từ tần suất thường đứng trước động từ thường.",
+      "voice_text": "Trạng từ tần suất thường đứng trước động từ thường. Vì vậy đáp án đúng là I usually drink coffee in the morning."
+    },
+    "outro_text": "Bạn làm đúng không? Comment đáp án nhé!",
+    "voice_vi": "vi-VN-HoaiMyNeural",
+    "voice_en": "en-US-ChristopherNeural",
+    "bg_query": "city night lights",
+    "caption": "Bẫy ngữ pháp USUALLY + V ai cũng từng sai ít nhất 1 lần! #tienganh #quiz #englishquiz",
+    "hashtags": "#tienganh #learnontiktok #englishquiz #nguphaptienganh #hoctienganh"
+  },
+  {
+    "id": "quiz_066",
+    "category": "Cấu trúc kinh điển",
+    "hook_text": "3 giây thử tài! Chọn đáp án nào?",
+    "question_vi": "“Cô ấy luôn đến đúng giờ.”",
+    "options": [
+      {
+        "key": "A",
+        "text": "She always arrive on time."
+      },
+      {
+        "key": "B",
+        "text": "She always arrives on time."
+      },
+      {
+        "key": "C",
+        "text": "She always arriving on time."
+      }
+    ],
+    "correct_key": "B",
+    "reveal_text_vi": "Đáp án đúng là B!",
+    "reveal_text_en": "She always arrives on time.",
+    "explanation": {
+      "title": "BẪY KINH ĐIỂN: HE/SHE/IT + V-S",
+      "main_rule": "ngôi thứ ba số ít + V-s/es",
+      "trap_note": "Hiện tại đơn với she/he/it cần thêm -s/-es.",
+      "voice_text": "Hiện tại đơn với she/he/it cần thêm -s/-es. Vì vậy đáp án đúng là She always arrives on time."
+    },
+    "outro_text": "Bạn làm đúng không? Comment đáp án nhé!",
+    "voice_vi": "vi-VN-HoaiMyNeural",
+    "voice_en": "en-US-ChristopherNeural",
+    "bg_query": "modern office laptop",
+    "caption": "Bẫy ngữ pháp HE/SHE/IT + V-S ai cũng từng sai ít nhất 1 lần! #tienganh #quiz #englishquiz",
+    "hashtags": "#tienganh #learnontiktok #englishquiz #nguphaptienganh #hoctienganh"
+  },
+  {
+    "id": "quiz_067",
+    "category": "Cấu trúc kinh điển",
+    "hook_text": "3 giây thử tài! Chọn đáp án nào?",
+    "question_vi": "“Bạn có thích cà phê không?”",
+    "options": [
+      {
+        "key": "A",
+        "text": "Do you like coffee?"
+      },
+      {
+        "key": "B",
+        "text": "Does you like coffee?"
+      },
+      {
+        "key": "C",
+        "text": "Do you likes coffee?"
+      }
+    ],
+    "correct_key": "A",
+    "reveal_text_vi": "Đáp án đúng là A!",
+    "reveal_text_en": "Do you like coffee?",
+    "explanation": {
+      "title": "BẪY KINH ĐIỂN: DO + S + V",
+      "main_rule": "Do + chủ ngữ + V : câu hỏi hiện tại đơn",
+      "trap_note": "Sau do/does, động từ chính trở về nguyên mẫu.",
+      "voice_text": "Sau do/does, động từ chính trở về nguyên mẫu. Vì vậy đáp án đúng là Do you like coffee?."
+    },
+    "outro_text": "Bạn làm đúng không? Comment đáp án nhé!",
+    "voice_vi": "vi-VN-HoaiMyNeural",
+    "voice_en": "en-US-ChristopherNeural",
+    "bg_query": "library books",
+    "caption": "Bẫy ngữ pháp DO + S + V ai cũng từng sai ít nhất 1 lần! #tienganh #quiz #englishquiz",
+    "hashtags": "#tienganh #learnontiktok #englishquiz #nguphaptienganh #hoctienganh"
+  },
+  {
+    "id": "quiz_068",
+    "category": "Cấu trúc kinh điển",
+    "hook_text": "3 giây thử tài! Chọn đáp án nào?",
+    "question_vi": "“Cô ấy có thích cà phê không?”",
+    "options": [
+      {
+        "key": "A",
+        "text": "Does she likes coffee?"
+      },
+      {
+        "key": "B",
+        "text": "Does she like coffee?"
+      },
+      {
+        "key": "C",
+        "text": "Do she like coffee?"
+      }
+    ],
+    "correct_key": "B",
+    "reveal_text_vi": "Đáp án đúng là B!",
+    "reveal_text_en": "Does she like coffee?",
+    "explanation": {
+      "title": "BẪY KINH ĐIỂN: DOES + S + V",
+      "main_rule": "Does + chủ ngữ + V : câu hỏi hiện tại đơn",
+      "trap_note": "Sau does, động từ chính không thêm -s.",
+      "voice_text": "Sau does, động từ chính không thêm -s. Vì vậy đáp án đúng là Does she like coffee?."
+    },
+    "outro_text": "Bạn làm đúng không? Comment đáp án nhé!",
+    "voice_vi": "vi-VN-HoaiMyNeural",
+    "voice_en": "en-US-ChristopherNeural",
+    "bg_query": "rainy window",
+    "caption": "Bẫy ngữ pháp DOES + S + V ai cũng từng sai ít nhất 1 lần! #tienganh #quiz #englishquiz",
+    "hashtags": "#tienganh #learnontiktok #englishquiz #nguphaptienganh #hoctienganh"
+  },
+  {
+    "id": "quiz_069",
+    "category": "Cấu trúc kinh điển",
+    "hook_text": "3 giây thử tài! Chọn đáp án nào?",
+    "question_vi": "“Tôi không thích thức ăn cay.”",
+    "options": [
+      {
+        "key": "A",
+        "text": "I don't likes spicy food."
+      },
+      {
+        "key": "B",
+        "text": "I don't like spicy food."
+      },
+      {
+        "key": "C",
+        "text": "I doesn't like spicy food."
+      }
+    ],
+    "correct_key": "B",
+    "reveal_text_vi": "Đáp án đúng là B!",
+    "reveal_text_en": "I don't like spicy food.",
+    "explanation": {
+      "title": "BẪY KINH ĐIỂN: DON'T + V",
+      "main_rule": "don't + V : phủ định hiện tại đơn",
+      "trap_note": "Sau don't dùng động từ nguyên mẫu.",
+      "voice_text": "Sau don't dùng động từ nguyên mẫu. Vì vậy đáp án đúng là I don't like spicy food."
+    },
+    "outro_text": "Bạn làm đúng không? Comment đáp án nhé!",
+    "voice_vi": "vi-VN-HoaiMyNeural",
+    "voice_en": "en-US-ChristopherNeural",
+    "bg_query": "beach sunset",
+    "caption": "Bẫy ngữ pháp DON'T + V ai cũng từng sai ít nhất 1 lần! #tienganh #quiz #englishquiz",
+    "hashtags": "#tienganh #learnontiktok #englishquiz #nguphaptienganh #hoctienganh"
+  },
+  {
+    "id": "quiz_070",
+    "category": "Cấu trúc kinh điển",
+    "hook_text": "3 giây thử tài! Chọn đáp án nào?",
+    "question_vi": "“Cô ấy không làm việc vào Chủ nhật.”",
+    "options": [
+      {
+        "key": "A",
+        "text": "She doesn't work on Sunday."
+      },
+      {
+        "key": "B",
+        "text": "She doesn't works on Sunday."
+      },
+      {
+        "key": "C",
+        "text": "She don't work on Sunday."
+      }
+    ],
+    "correct_key": "A",
+    "reveal_text_vi": "Đáp án đúng là A!",
+    "reveal_text_en": "She doesn't work on Sunday.",
+    "explanation": {
+      "title": "BẪY KINH ĐIỂN: DOESN'T + V",
+      "main_rule": "doesn't + V : phủ định ngôi thứ ba",
+      "trap_note": "Sau doesn't dùng động từ nguyên mẫu.",
+      "voice_text": "Sau doesn't dùng động từ nguyên mẫu. Vì vậy đáp án đúng là She doesn't work on Sunday."
+    },
+    "outro_text": "Bạn làm đúng không? Comment đáp án nhé!",
+    "voice_vi": "vi-VN-HoaiMyNeural",
+    "voice_en": "en-US-ChristopherNeural",
+    "bg_query": "coffee study desk",
+    "caption": "Bẫy ngữ pháp DOESN'T + V ai cũng từng sai ít nhất 1 lần! #tienganh #quiz #englishquiz",
+    "hashtags": "#tienganh #learnontiktok #englishquiz #nguphaptienganh #hoctienganh"
+  },
+  {
+    "id": "quiz_071",
+    "category": "Cấu trúc kinh điển",
+    "hook_text": "3 giây thử tài! Chọn đáp án nào?",
+    "question_vi": "“Tôi đã đi đến trường hôm qua.”",
+    "options": [
+      {
+        "key": "A",
+        "text": "I go to school yesterday."
+      },
+      {
+        "key": "B",
+        "text": "I went to school yesterday."
+      },
+      {
+        "key": "C",
+        "text": "I gone to school yesterday."
+      }
+    ],
+    "correct_key": "B",
+    "reveal_text_vi": "Đáp án đúng là B!",
+    "reveal_text_en": "I went to school yesterday.",
+    "explanation": {
+      "title": "BẪY KINH ĐIỂN: PAST SIMPLE + V2",
+      "main_rule": "quá khứ đơn : V2/ed",
+      "trap_note": "Dùng dạng quá khứ của động từ cho hành động đã kết thúc.",
+      "voice_text": "Dùng dạng quá khứ của động từ cho hành động đã kết thúc. Vì vậy đáp án đúng là I went to school yesterday."
+    },
+    "outro_text": "Bạn làm đúng không? Comment đáp án nhé!",
+    "voice_vi": "vi-VN-HoaiMyNeural",
+    "voice_en": "en-US-ChristopherNeural",
+    "bg_query": "student studying english",
+    "caption": "Bẫy ngữ pháp PAST SIMPLE + V2 ai cũng từng sai ít nhất 1 lần! #tienganh #quiz #englishquiz",
+    "hashtags": "#tienganh #learnontiktok #englishquiz #nguphaptienganh #hoctienganh"
+  },
+  {
+    "id": "quiz_072",
+    "category": "Cấu trúc kinh điển",
+    "hook_text": "3 giây thử tài! Chọn đáp án nào?",
+    "question_vi": "“Bạn đã xem bộ phim đó chưa?”",
+    "options": [
+      {
+        "key": "A",
+        "text": "Did you watched the movie?"
+      },
+      {
+        "key": "B",
+        "text": "Did you watch the movie?"
+      },
+      {
+        "key": "C",
+        "text": "Did you watching the movie?"
+      }
+    ],
+    "correct_key": "B",
+    "reveal_text_vi": "Đáp án đúng là B!",
+    "reveal_text_en": "Did you watch the movie?",
+    "explanation": {
+      "title": "BẪY KINH ĐIỂN: DID + S + V",
+      "main_rule": "did + chủ ngữ + V : câu hỏi quá khứ",
+      "trap_note": "Sau did, động từ chính trở về nguyên mẫu.",
+      "voice_text": "Sau did, động từ chính trở về nguyên mẫu. Vì vậy đáp án đúng là Did you watch the movie?."
+    },
+    "outro_text": "Bạn làm đúng không? Comment đáp án nhé!",
+    "voice_vi": "vi-VN-HoaiMyNeural",
+    "voice_en": "en-US-ChristopherNeural",
+    "bg_query": "student studying english",
+    "caption": "Bẫy ngữ pháp DID + S + V ai cũng từng sai ít nhất 1 lần! #tienganh #quiz #englishquiz",
+    "hashtags": "#tienganh #learnontiktok #englishquiz #nguphaptienganh #hoctienganh"
+  },
+  {
+    "id": "quiz_073",
+    "category": "Cấu trúc kinh điển",
+    "hook_text": "3 giây thử tài! Chọn đáp án nào?",
+    "question_vi": "“Tôi không đi làm hôm qua.”",
+    "options": [
+      {
+        "key": "A",
+        "text": "I didn't went to work yesterday."
+      },
+      {
+        "key": "B",
+        "text": "I didn't go to work yesterday."
+      },
+      {
+        "key": "C",
+        "text": "I didn't going to work yesterday."
+      }
+    ],
+    "correct_key": "B",
+    "reveal_text_vi": "Đáp án đúng là B!",
+    "reveal_text_en": "I didn't go to work yesterday.",
+    "explanation": {
+      "title": "BẪY KINH ĐIỂN: DIDN'T + V",
+      "main_rule": "didn't + V : phủ định quá khứ",
+      "trap_note": "Sau didn't dùng động từ nguyên mẫu.",
+      "voice_text": "Sau didn't dùng động từ nguyên mẫu. Vì vậy đáp án đúng là I didn't go to work yesterday."
+    },
+    "outro_text": "Bạn làm đúng không? Comment đáp án nhé!",
+    "voice_vi": "vi-VN-HoaiMyNeural",
+    "voice_en": "en-US-ChristopherNeural",
+    "bg_query": "student studying english",
+    "caption": "Bẫy ngữ pháp DIDN'T + V ai cũng từng sai ít nhất 1 lần! #tienganh #quiz #englishquiz",
+    "hashtags": "#tienganh #learnontiktok #englishquiz #nguphaptienganh #hoctienganh"
+  },
+  {
+    "id": "quiz_074",
+    "category": "Cấu trúc kinh điển",
+    "hook_text": "3 giây thử tài! Chọn đáp án nào?",
+    "question_vi": "“Khi tôi đến, cô ấy đang ngủ.”",
+    "options": [
+      {
+        "key": "A",
+        "text": "When I arrived, she was sleeping."
+      },
+      {
+        "key": "B",
+        "text": "When I arrived, she slept."
+      },
+      {
+        "key": "C",
+        "text": "When I was arrive, she was sleeping."
+      }
+    ],
+    "correct_key": "A",
+    "reveal_text_vi": "Đáp án đúng là A!",
+    "reveal_text_en": "When I arrived, she was sleeping.",
+    "explanation": {
+      "title": "BẪY KINH ĐIỂN: PAST CONTINUOUS",
+      "main_rule": "was/were + V-ing : đang diễn ra tại một thời điểm quá khứ",
+      "trap_note": "Một hành động đang diễn ra có thể bị hành động khác xen vào.",
+      "voice_text": "Một hành động đang diễn ra có thể bị hành động khác xen vào. Vì vậy đáp án đúng là When I arrived, she was sleeping."
+    },
+    "outro_text": "Bạn làm đúng không? Comment đáp án nhé!",
+    "voice_vi": "vi-VN-HoaiMyNeural",
+    "voice_en": "en-US-ChristopherNeural",
+    "bg_query": "modern office laptop",
+    "caption": "Bẫy ngữ pháp PAST CONTINUOUS ai cũng từng sai ít nhất 1 lần! #tienganh #quiz #englishquiz",
+    "hashtags": "#tienganh #learnontiktok #englishquiz #nguphaptienganh #hoctienganh"
+  },
+  {
+    "id": "quiz_075",
+    "category": "Cấu trúc kinh điển",
+    "hook_text": "3 giây thử tài! Chọn đáp án nào?",
+    "question_vi": "“Trong khi tôi đang nấu ăn, anh ấy gọi điện.”",
+    "options": [
+      {
+        "key": "A",
+        "text": "While I cooked, he called."
+      },
+      {
+        "key": "B",
+        "text": "While I was cooking, he called."
+      },
+      {
+        "key": "C",
+        "text": "While I was cook, he called."
+      }
+    ],
+    "correct_key": "B",
+    "reveal_text_vi": "Đáp án đúng là B!",
+    "reveal_text_en": "While I was cooking, he called.",
+    "explanation": {
+      "title": "BẪY KINH ĐIỂN: WHILE + WAS/WERE + V-ING",
+      "main_rule": "while + quá khứ tiếp diễn",
+      "trap_note": "While thường dùng để giới thiệu hành động đang diễn ra.",
+      "voice_text": "While thường dùng để giới thiệu hành động đang diễn ra. Vì vậy đáp án đúng là While I was cooking, he called."
+    },
+    "outro_text": "Bạn làm đúng không? Comment đáp án nhé!",
+    "voice_vi": "vi-VN-HoaiMyNeural",
+    "voice_en": "en-US-ChristopherNeural",
+    "bg_query": "beach sunset",
+    "caption": "Bẫy ngữ pháp WHILE + WAS/WERE + V-ING ai cũng từng sai ít nhất 1 lần! #tienganh #quiz #englishquiz",
+    "hashtags": "#tienganh #learnontiktok #englishquiz #nguphaptienganh #hoctienganh"
+  },
+  {
+    "id": "quiz_076",
+    "category": "Cấu trúc kinh điển",
+    "hook_text": "3 giây thử tài! Chọn đáp án nào?",
+    "question_vi": "“Tôi sẽ gặp bạn vào ngày mai.”",
+    "options": [
+      {
+        "key": "A",
+        "text": "I am meeting you tomorrow."
+      },
+      {
+        "key": "B",
+        "text": "I am meet you tomorrow."
+      },
+      {
+        "key": "C",
+        "text": "I meeting you tomorrow."
+      }
+    ],
+    "correct_key": "A",
+    "reveal_text_vi": "Đáp án đúng là A!",
+    "reveal_text_en": "I am meeting you tomorrow.",
+    "explanation": {
+      "title": "BẪY KINH ĐIỂN: BE + V-ING FOR ARRANGEMENT",
+      "main_rule": "hiện tại tiếp diễn cho lịch hẹn chắc chắn",
+      "trap_note": "Hiện tại tiếp diễn có thể dùng cho kế hoạch đã sắp xếp.",
+      "voice_text": "Hiện tại tiếp diễn có thể dùng cho kế hoạch đã sắp xếp. Vì vậy đáp án đúng là I am meeting you tomorrow."
+    },
+    "outro_text": "Bạn làm đúng không? Comment đáp án nhé!",
+    "voice_vi": "vi-VN-HoaiMyNeural",
+    "voice_en": "en-US-ChristopherNeural",
+    "bg_query": "beach sunset",
+    "caption": "Bẫy ngữ pháp BE + V-ING FOR ARRANGEMENT ai cũng từng sai ít nhất 1 lần! #tienganh #quiz #englishquiz",
+    "hashtags": "#tienganh #learnontiktok #englishquiz #nguphaptienganh #hoctienganh"
+  },
+  {
+    "id": "quiz_077",
+    "category": "Cấu trúc kinh điển",
+    "hook_text": "3 giây thử tài! Chọn đáp án nào?",
+    "question_vi": "“Tôi sẽ gọi cho bạn sau.”",
+    "options": [
+      {
+        "key": "A",
+        "text": "I call you later."
+      },
+      {
+        "key": "B",
+        "text": "I will call you later."
+      },
+      {
+        "key": "C",
+        "text": "I will calling you later."
+      }
+    ],
+    "correct_key": "B",
+    "reveal_text_vi": "Đáp án đúng là B!",
+    "reveal_text_en": "I will call you later.",
+    "explanation": {
+      "title": "BẪY KINH ĐIỂN: WILL + V",
+      "main_rule": "will + V : quyết định/dự đoán tương lai",
+      "trap_note": "Sau will dùng động từ nguyên mẫu.",
+      "voice_text": "Sau will dùng động từ nguyên mẫu. Vì vậy đáp án đúng là I will call you later."
+    },
+    "outro_text": "Bạn làm đúng không? Comment đáp án nhé!",
+    "voice_vi": "vi-VN-HoaiMyNeural",
+    "voice_en": "en-US-ChristopherNeural",
+    "bg_query": "student studying english",
+    "caption": "Bẫy ngữ pháp WILL + V ai cũng từng sai ít nhất 1 lần! #tienganh #quiz #englishquiz",
+    "hashtags": "#tienganh #learnontiktok #englishquiz #nguphaptienganh #hoctienganh"
+  },
+  {
+    "id": "quiz_078",
+    "category": "Cấu trúc kinh điển",
+    "hook_text": "3 giây thử tài! Chọn đáp án nào?",
+    "question_vi": "“Tôi định học tối nay.”",
+    "options": [
+      {
+        "key": "A",
+        "text": "I'm going to study tonight."
+      },
+      {
+        "key": "B",
+        "text": "I'm going study tonight."
+      },
+      {
+        "key": "C",
+        "text": "I going to study tonight."
+      }
+    ],
+    "correct_key": "A",
+    "reveal_text_vi": "Đáp án đúng là A!",
+    "reveal_text_en": "I'm going to study tonight.",
+    "explanation": {
+      "title": "BẪY KINH ĐIỂN: BE GOING TO + V",
+      "main_rule": "be going to + V : dự định",
+      "trap_note": "Sau going to dùng động từ nguyên mẫu.",
+      "voice_text": "Sau going to dùng động từ nguyên mẫu. Vì vậy đáp án đúng là I'm going to study tonight."
+    },
+    "outro_text": "Bạn làm đúng không? Comment đáp án nhé!",
+    "voice_vi": "vi-VN-HoaiMyNeural",
+    "voice_en": "en-US-ChristopherNeural",
+    "bg_query": "beach sunset",
+    "caption": "Bẫy ngữ pháp BE GOING TO + V ai cũng từng sai ít nhất 1 lần! #tienganh #quiz #englishquiz",
+    "hashtags": "#tienganh #learnontiktok #englishquiz #nguphaptienganh #hoctienganh"
+  },
+  {
+    "id": "quiz_079",
+    "category": "Cấu trúc kinh điển",
+    "hook_text": "3 giây thử tài! Chọn đáp án nào?",
+    "question_vi": "“Trời sắp mưa.”",
+    "options": [
+      {
+        "key": "A",
+        "text": "It's going to rain."
+      },
+      {
+        "key": "B",
+        "text": "It's going rain."
+      },
+      {
+        "key": "C",
+        "text": "It going to rain."
+      }
+    ],
+    "correct_key": "A",
+    "reveal_text_vi": "Đáp án đúng là A!",
+    "reveal_text_en": "It's going to rain.",
+    "explanation": {
+      "title": "BẪY KINH ĐIỂN: BE GOING TO + V",
+      "main_rule": "be going to + V : dự đoán có dấu hiệu",
+      "trap_note": "Cấu trúc cần be + going to + động từ nguyên mẫu.",
+      "voice_text": "Cấu trúc cần be + going to + động từ nguyên mẫu. Vì vậy đáp án đúng là It's going to rain."
+    },
+    "outro_text": "Bạn làm đúng không? Comment đáp án nhé!",
+    "voice_vi": "vi-VN-HoaiMyNeural",
+    "voice_en": "en-US-ChristopherNeural",
+    "bg_query": "train station travel",
+    "caption": "Bẫy ngữ pháp BE GOING TO + V ai cũng từng sai ít nhất 1 lần! #tienganh #quiz #englishquiz",
+    "hashtags": "#tienganh #learnontiktok #englishquiz #nguphaptienganh #hoctienganh"
+  },
+  {
+    "id": "quiz_080",
+    "category": "Cấu trúc kinh điển",
+    "hook_text": "3 giây thử tài! Chọn đáp án nào?",
+    "question_vi": "“Đây là cuốn sách mà tôi đã mua.”",
+    "options": [
+      {
+        "key": "A",
+        "text": "This is the book who I bought."
+      },
+      {
+        "key": "B",
+        "text": "This is the book that I bought."
+      },
+      {
+        "key": "C",
+        "text": "This is the book where I bought."
+      }
+    ],
+    "correct_key": "B",
+    "reveal_text_vi": "Đáp án đúng là B!",
+    "reveal_text_en": "This is the book that I bought.",
+    "explanation": {
+      "title": "BẪY KINH ĐIỂN: THAT FOR THINGS",
+      "main_rule": "that : đại từ quan hệ cho người/vật trong nhiều trường hợp",
+      "trap_note": "That có thể thay thế which trong mệnh đề quan hệ xác định.",
+      "voice_text": "That có thể thay thế which trong mệnh đề quan hệ xác định. Vì vậy đáp án đúng là This is the book that I bought."
+    },
+    "outro_text": "Bạn làm đúng không? Comment đáp án nhé!",
+    "voice_vi": "vi-VN-HoaiMyNeural",
+    "voice_en": "en-US-ChristopherNeural",
+    "bg_query": "library books",
+    "caption": "Bẫy ngữ pháp THAT FOR THINGS ai cũng từng sai ít nhất 1 lần! #tienganh #quiz #englishquiz",
+    "hashtags": "#tienganh #learnontiktok #englishquiz #nguphaptienganh #hoctienganh"
+  },
+  {
+    "id": "quiz_081",
+    "category": "Cấu trúc kinh điển",
+    "hook_text": "3 giây thử tài! Chọn đáp án nào?",
+    "question_vi": "“Người đàn ông đang đứng kia là bố tôi.”",
+    "options": [
+      {
+        "key": "A",
+        "text": "The man which is standing there is my father."
+      },
+      {
+        "key": "B",
+        "text": "The man who is standing there is my father."
+      },
+      {
+        "key": "C",
+        "text": "The man where is standing there is my father."
+      }
+    ],
+    "correct_key": "B",
+    "reveal_text_vi": "Đáp án đúng là B!",
+    "reveal_text_en": "The man who is standing there is my father.",
+    "explanation": {
+      "title": "BẪY KINH ĐIỂN: WHO FOR PEOPLE",
+      "main_rule": "who : đại từ quan hệ chỉ người",
+      "trap_note": "Who dùng cho người trong mệnh đề quan hệ.",
+      "voice_text": "Who dùng cho người trong mệnh đề quan hệ. Vì vậy đáp án đúng là The man who is standing there is my father."
+    },
+    "outro_text": "Bạn làm đúng không? Comment đáp án nhé!",
+    "voice_vi": "vi-VN-HoaiMyNeural",
+    "voice_en": "en-US-ChristopherNeural",
+    "bg_query": "sunset airport travel",
+    "caption": "Bẫy ngữ pháp WHO FOR PEOPLE ai cũng từng sai ít nhất 1 lần! #tienganh #quiz #englishquiz",
+    "hashtags": "#tienganh #learnontiktok #englishquiz #nguphaptienganh #hoctienganh"
+  },
+  {
+    "id": "quiz_082",
+    "category": "Cấu trúc kinh điển",
+    "hook_text": "3 giây thử tài! Chọn đáp án nào?",
+    "question_vi": "“Đây là nơi tôi sinh ra.”",
+    "options": [
+      {
+        "key": "A",
+        "text": "This is the place who I was born."
+      },
+      {
+        "key": "B",
+        "text": "This is the place where I was born."
+      },
+      {
+        "key": "C",
+        "text": "This is the place which I was born."
+      }
+    ],
+    "correct_key": "B",
+    "reveal_text_vi": "Đáp án đúng là B!",
+    "reveal_text_en": "This is the place where I was born.",
+    "explanation": {
+      "title": "BẪY KINH ĐIỂN: WHERE FOR PLACES",
+      "main_rule": "where : đại từ/trạng từ quan hệ chỉ nơi chốn",
+      "trap_note": "Where dùng để nối với danh từ chỉ nơi chốn.",
+      "voice_text": "Where dùng để nối với danh từ chỉ nơi chốn. Vì vậy đáp án đúng là This is the place where I was born."
+    },
+    "outro_text": "Bạn làm đúng không? Comment đáp án nhé!",
+    "voice_vi": "vi-VN-HoaiMyNeural",
+    "voice_en": "en-US-ChristopherNeural",
+    "bg_query": "city night lights",
+    "caption": "Bẫy ngữ pháp WHERE FOR PLACES ai cũng từng sai ít nhất 1 lần! #tienganh #quiz #englishquiz",
+    "hashtags": "#tienganh #learnontiktok #englishquiz #nguphaptienganh #hoctienganh"
+  },
+  {
+    "id": "quiz_083",
+    "category": "Cấu trúc kinh điển",
+    "hook_text": "3 giây thử tài! Chọn đáp án nào?",
+    "question_vi": "“Người mà tôi gặp hôm qua rất thân thiện.”",
+    "options": [
+      {
+        "key": "A",
+        "text": "The person which I met yesterday was friendly."
+      },
+      {
+        "key": "B",
+        "text": "The person who I met yesterday was friendly."
+      },
+      {
+        "key": "C",
+        "text": "The person where I met yesterday was friendly."
+      }
+    ],
+    "correct_key": "B",
+    "reveal_text_vi": "Đáp án đúng là B!",
+    "reveal_text_en": "The person who I met yesterday was friendly.",
+    "explanation": {
+      "title": "BẪY KINH ĐIỂN: WHO FOR PEOPLE",
+      "main_rule": "who : chỉ người",
+      "trap_note": "Trong mệnh đề quan hệ chỉ người, who là lựa chọn phổ biến.",
+      "voice_text": "Trong mệnh đề quan hệ chỉ người, who là lựa chọn phổ biến. Vì vậy đáp án đúng là The person who I met yesterday was friendly."
+    },
+    "outro_text": "Bạn làm đúng không? Comment đáp án nhé!",
+    "voice_vi": "vi-VN-HoaiMyNeural",
+    "voice_en": "en-US-ChristopherNeural",
+    "bg_query": "modern office laptop",
+    "caption": "Bẫy ngữ pháp WHO FOR PEOPLE ai cũng từng sai ít nhất 1 lần! #tienganh #quiz #englishquiz",
+    "hashtags": "#tienganh #learnontiktok #englishquiz #nguphaptienganh #hoctienganh"
+  },
+  {
+    "id": "quiz_084",
+    "category": "Cấu trúc kinh điển",
+    "hook_text": "3 giây thử tài! Chọn đáp án nào?",
+    "question_vi": "“Tôi đã mua chiếc xe được sản xuất ở Nhật.”",
+    "options": [
+      {
+        "key": "A",
+        "text": "I bought a car made in Japan."
+      },
+      {
+        "key": "B",
+        "text": "I bought a car making in Japan."
+      },
+      {
+        "key": "C",
+        "text": "I bought a car make in Japan."
+      }
+    ],
+    "correct_key": "A",
+    "reveal_text_vi": "Đáp án đúng là A!",
+    "reveal_text_en": "I bought a car made in Japan.",
+    "explanation": {
+      "title": "BẪY KINH ĐIỂN: PAST PARTICIPLE PHRASE",
+      "main_rule": "V3 dùng để rút gọn mệnh đề bị động",
+      "trap_note": "Made in Japan mang nghĩa được sản xuất tại Nhật.",
+      "voice_text": "Made in Japan mang nghĩa được sản xuất tại Nhật. Vì vậy đáp án đúng là I bought a car made in Japan."
+    },
+    "outro_text": "Bạn làm đúng không? Comment đáp án nhé!",
+    "voice_vi": "vi-VN-HoaiMyNeural",
+    "voice_en": "en-US-ChristopherNeural",
+    "bg_query": "cozy cafe",
+    "caption": "Bẫy ngữ pháp PAST PARTICIPLE PHRASE ai cũng từng sai ít nhất 1 lần! #tienganh #quiz #englishquiz",
+    "hashtags": "#tienganh #learnontiktok #englishquiz #nguphaptienganh #hoctienganh"
+  },
+  {
+    "id": "quiz_085",
+    "category": "Cấu trúc kinh điển",
+    "hook_text": "3 giây thử tài! Chọn đáp án nào?",
+    "question_vi": "“Cô ấy đang mặc một chiếc váy màu đỏ.”",
+    "options": [
+      {
+        "key": "A",
+        "text": "She is wearing a red dress."
+      },
+      {
+        "key": "B",
+        "text": "She is wear a red dress."
+      },
+      {
+        "key": "C",
+        "text": "She wearing a red dress."
+      }
+    ],
+    "correct_key": "A",
+    "reveal_text_vi": "Đáp án đúng là A!",
+    "reveal_text_en": "She is wearing a red dress.",
+    "explanation": {
+      "title": "BẪY KINH ĐIỂN: WEAR + V-ING",
+      "main_rule": "be + V-ing : đang mặc",
+      "trap_note": "Hiện tại tiếp diễn dùng để mô tả hành động đang diễn ra.",
+      "voice_text": "Hiện tại tiếp diễn dùng để mô tả hành động đang diễn ra. Vì vậy đáp án đúng là She is wearing a red dress."
+    },
+    "outro_text": "Bạn làm đúng không? Comment đáp án nhé!",
+    "voice_vi": "vi-VN-HoaiMyNeural",
+    "voice_en": "en-US-ChristopherNeural",
+    "bg_query": "sunset airport travel",
+    "caption": "Bẫy ngữ pháp WEAR + V-ING ai cũng từng sai ít nhất 1 lần! #tienganh #quiz #englishquiz",
+    "hashtags": "#tienganh #learnontiktok #englishquiz #nguphaptienganh #hoctienganh"
+  },
+  {
+    "id": "quiz_086",
+    "category": "Cấu trúc kinh điển",
+    "hook_text": "3 giây thử tài! Chọn đáp án nào?",
+    "question_vi": "“Tôi đã hoàn thành công việc trước 5 giờ.”",
+    "options": [
+      {
+        "key": "A",
+        "text": "I had finished the work before 5."
+      },
+      {
+        "key": "B",
+        "text": "I have finish the work before 5."
+      },
+      {
+        "key": "C",
+        "text": "I had finish the work before 5."
+      }
+    ],
+    "correct_key": "A",
+    "reveal_text_vi": "Đáp án đúng là A!",
+    "reveal_text_en": "I had finished the work before 5.",
+    "explanation": {
+      "title": "BẪY KINH ĐIỂN: PAST PERFECT",
+      "main_rule": "had + V3 : đã hoàn thành trước một thời điểm quá khứ",
+      "trap_note": "Past perfect dùng cho hành động xảy ra trước một hành động/thời điểm quá khứ khác.",
+      "voice_text": "Past perfect dùng cho hành động xảy ra trước một hành động/thời điểm quá khứ khác. Vì vậy đáp án đúng là I had finished the work before 5."
+    },
+    "outro_text": "Bạn làm đúng không? Comment đáp án nhé!",
+    "voice_vi": "vi-VN-HoaiMyNeural",
+    "voice_en": "en-US-ChristopherNeural",
+    "bg_query": "library books",
+    "caption": "Bẫy ngữ pháp PAST PERFECT ai cũng từng sai ít nhất 1 lần! #tienganh #quiz #englishquiz",
+    "hashtags": "#tienganh #learnontiktok #englishquiz #nguphaptienganh #hoctienganh"
+  },
+  {
+    "id": "quiz_087",
+    "category": "Cấu trúc kinh điển",
+    "hook_text": "3 giây thử tài! Chọn đáp án nào?",
+    "question_vi": "“Khi tôi đến, họ đã rời đi.”",
+    "options": [
+      {
+        "key": "A",
+        "text": "When I arrived, they had left."
+      },
+      {
+        "key": "B",
+        "text": "When I arrived, they have left."
+      },
+      {
+        "key": "C",
+        "text": "When I arrive, they had left."
+      }
+    ],
+    "correct_key": "A",
+    "reveal_text_vi": "Đáp án đúng là A!",
+    "reveal_text_en": "When I arrived, they had left.",
+    "explanation": {
+      "title": "BẪY KINH ĐIỂN: HAD + V3",
+      "main_rule": "had + V3 : xảy ra trước một hành động quá khứ khác",
+      "trap_note": "Past perfect nhấn mạnh hành động xảy ra trước.",
+      "voice_text": "Past perfect nhấn mạnh hành động xảy ra trước. Vì vậy đáp án đúng là When I arrived, they had left."
+    },
+    "outro_text": "Bạn làm đúng không? Comment đáp án nhé!",
+    "voice_vi": "vi-VN-HoaiMyNeural",
+    "voice_en": "en-US-ChristopherNeural",
+    "bg_query": "beach sunset",
+    "caption": "Bẫy ngữ pháp HAD + V3 ai cũng từng sai ít nhất 1 lần! #tienganh #quiz #englishquiz",
+    "hashtags": "#tienganh #learnontiktok #englishquiz #nguphaptienganh #hoctienganh"
+  },
+  {
+    "id": "quiz_088",
+    "category": "Cấu trúc kinh điển",
+    "hook_text": "3 giây thử tài! Chọn đáp án nào?",
+    "question_vi": "“Tôi chưa làm xong.”",
+    "options": [
+      {
+        "key": "A",
+        "text": "I haven't finished yet."
+      },
+      {
+        "key": "B",
+        "text": "I haven't finish yet."
+      },
+      {
+        "key": "C",
+        "text": "I don't have finished yet."
+      }
+    ],
+    "correct_key": "A",
+    "reveal_text_vi": "Đáp án đúng là A!",
+    "reveal_text_en": "I haven't finished yet.",
+    "explanation": {
+      "title": "BẪY KINH ĐIỂN: HAVEN'T + V3",
+      "main_rule": "haven't + V3 : chưa làm gì",
+      "trap_note": "Yet thường xuất hiện trong câu phủ định hiện tại hoàn thành.",
+      "voice_text": "Yet thường xuất hiện trong câu phủ định hiện tại hoàn thành. Vì vậy đáp án đúng là I haven't finished yet."
+    },
+    "outro_text": "Bạn làm đúng không? Comment đáp án nhé!",
+    "voice_vi": "vi-VN-HoaiMyNeural",
+    "voice_en": "en-US-ChristopherNeural",
+    "bg_query": "rainy window",
+    "caption": "Bẫy ngữ pháp HAVEN'T + V3 ai cũng từng sai ít nhất 1 lần! #tienganh #quiz #englishquiz",
+    "hashtags": "#tienganh #learnontiktok #englishquiz #nguphaptienganh #hoctienganh"
+  },
+  {
+    "id": "quiz_089",
+    "category": "Cấu trúc kinh điển",
+    "hook_text": "3 giây thử tài! Chọn đáp án nào?",
+    "question_vi": "“Bạn đã bao giờ thử món này chưa?”",
+    "options": [
+      {
+        "key": "A",
+        "text": "Have you ever tried this dish?"
+      },
+      {
+        "key": "B",
+        "text": "Have you ever try this dish?"
+      },
+      {
+        "key": "C",
+        "text": "Did you ever tried this dish?"
+      }
+    ],
+    "correct_key": "A",
+    "reveal_text_vi": "Đáp án đúng là A!",
+    "reveal_text_en": "Have you ever tried this dish?",
+    "explanation": {
+      "title": "BẪY KINH ĐIỂN: HAVE + EVER + V3",
+      "main_rule": "Have you ever + V3? : đã từng... chưa?",
+      "trap_note": "Ever thường dùng để hỏi về trải nghiệm.",
+      "voice_text": "Ever thường dùng để hỏi về trải nghiệm. Vì vậy đáp án đúng là Have you ever tried this dish?."
+    },
+    "outro_text": "Bạn làm đúng không? Comment đáp án nhé!",
+    "voice_vi": "vi-VN-HoaiMyNeural",
+    "voice_en": "en-US-ChristopherNeural",
+    "bg_query": "cozy cafe",
+    "caption": "Bẫy ngữ pháp HAVE + EVER + V3 ai cũng từng sai ít nhất 1 lần! #tienganh #quiz #englishquiz",
+    "hashtags": "#tienganh #learnontiktok #englishquiz #nguphaptienganh #hoctienganh"
+  },
+  {
+    "id": "quiz_090",
+    "category": "Cấu trúc kinh điển",
+    "hook_text": "3 giây thử tài! Chọn đáp án nào?",
+    "question_vi": "“Tôi đã sống ở đây từ khi còn nhỏ.”",
+    "options": [
+      {
+        "key": "A",
+        "text": "I have lived here since I was a child."
+      },
+      {
+        "key": "B",
+        "text": "I live here since I was a child."
+      },
+      {
+        "key": "C",
+        "text": "I have lived here for I was a child."
+      }
+    ],
+    "correct_key": "A",
+    "reveal_text_vi": "Đáp án đúng là A!",
+    "reveal_text_en": "I have lived here since I was a child.",
+    "explanation": {
+      "title": "BẪY KINH ĐIỂN: SINCE + CLAUSE",
+      "main_rule": "since + mệnh đề/mốc thời gian",
+      "trap_note": "Since giới thiệu thời điểm bắt đầu.",
+      "voice_text": "Since giới thiệu thời điểm bắt đầu. Vì vậy đáp án đúng là I have lived here since I was a child."
+    },
+    "outro_text": "Bạn làm đúng không? Comment đáp án nhé!",
+    "voice_vi": "vi-VN-HoaiMyNeural",
+    "voice_en": "en-US-ChristopherNeural",
+    "bg_query": "library books",
+    "caption": "Bẫy ngữ pháp SINCE + CLAUSE ai cũng từng sai ít nhất 1 lần! #tienganh #quiz #englishquiz",
+    "hashtags": "#tienganh #learnontiktok #englishquiz #nguphaptienganh #hoctienganh"
+  },
+  {
+    "id": "quiz_091",
+    "category": "Cấu trúc kinh điển",
+    "hook_text": "3 giây thử tài! Chọn đáp án nào?",
+    "question_vi": "“Tôi sẽ không bao giờ quên ngày này.”",
+    "options": [
+      {
+        "key": "A",
+        "text": "I will never forget this day."
+      },
+      {
+        "key": "B",
+        "text": "I will never forgetting this day."
+      },
+      {
+        "key": "C",
+        "text": "I never will forgot this day."
+      }
+    ],
+    "correct_key": "A",
+    "reveal_text_vi": "Đáp án đúng là A!",
+    "reveal_text_en": "I will never forget this day.",
+    "explanation": {
+      "title": "BẪY KINH ĐIỂN: WILL + NEVER + V",
+      "main_rule": "will + never + V : sẽ không bao giờ",
+      "trap_note": "Never thường đứng sau will và trước động từ chính.",
+      "voice_text": "Never thường đứng sau will và trước động từ chính. Vì vậy đáp án đúng là I will never forget this day."
+    },
+    "outro_text": "Bạn làm đúng không? Comment đáp án nhé!",
+    "voice_vi": "vi-VN-HoaiMyNeural",
+    "voice_en": "en-US-ChristopherNeural",
+    "bg_query": "modern office laptop",
+    "caption": "Bẫy ngữ pháp WILL + NEVER + V ai cũng từng sai ít nhất 1 lần! #tienganh #quiz #englishquiz",
+    "hashtags": "#tienganh #learnontiktok #englishquiz #nguphaptienganh #hoctienganh"
+  },
+  {
+    "id": "quiz_092",
+    "category": "Cấu trúc kinh điển",
+    "hook_text": "3 giây thử tài! Chọn đáp án nào?",
+    "question_vi": "“Bạn phải làm việc này ngay.”",
+    "options": [
+      {
+        "key": "A",
+        "text": "You have to doing this now."
+      },
+      {
+        "key": "B",
+        "text": "You have to do this now."
+      },
+      {
+        "key": "C",
+        "text": "You have do this now."
+      }
+    ],
+    "correct_key": "B",
+    "reveal_text_vi": "Đáp án đúng là B!",
+    "reveal_text_en": "You have to do this now.",
+    "explanation": {
+      "title": "BẪY KINH ĐIỂN: HAVE TO + V",
+      "main_rule": "have to + V : phải làm gì",
+      "trap_note": "Sau have to dùng động từ nguyên mẫu.",
+      "voice_text": "Sau have to dùng động từ nguyên mẫu. Vì vậy đáp án đúng là You have to do this now."
+    },
+    "outro_text": "Bạn làm đúng không? Comment đáp án nhé!",
+    "voice_vi": "vi-VN-HoaiMyNeural",
+    "voice_en": "en-US-ChristopherNeural",
+    "bg_query": "beach sunset",
+    "caption": "Bẫy ngữ pháp HAVE TO + V ai cũng từng sai ít nhất 1 lần! #tienganh #quiz #englishquiz",
+    "hashtags": "#tienganh #learnontiktok #englishquiz #nguphaptienganh #hoctienganh"
+  },
+  {
+    "id": "quiz_093",
+    "category": "Cấu trúc kinh điển",
+    "hook_text": "3 giây thử tài! Chọn đáp án nào?",
+    "question_vi": "“Tôi không cần phải đi.”",
+    "options": [
+      {
+        "key": "A",
+        "text": "I don't need to go."
+      },
+      {
+        "key": "B",
+        "text": "I don't need go."
+      },
+      {
+        "key": "C",
+        "text": "I don't need going."
+      }
+    ],
+    "correct_key": "A",
+    "reveal_text_vi": "Đáp án đúng là A!",
+    "reveal_text_en": "I don't need to go.",
+    "explanation": {
+      "title": "BẪY KINH ĐIỂN: NEED TO + V",
+      "main_rule": "need to + V : cần làm gì",
+      "trap_note": "Need to đi với động từ nguyên mẫu có to.",
+      "voice_text": "Need to đi với động từ nguyên mẫu có to. Vì vậy đáp án đúng là I don't need to go."
+    },
+    "outro_text": "Bạn làm đúng không? Comment đáp án nhé!",
+    "voice_vi": "vi-VN-HoaiMyNeural",
+    "voice_en": "en-US-ChristopherNeural",
+    "bg_query": "beach sunset",
+    "caption": "Bẫy ngữ pháp NEED TO + V ai cũng từng sai ít nhất 1 lần! #tienganh #quiz #englishquiz",
+    "hashtags": "#tienganh #learnontiktok #englishquiz #nguphaptienganh #hoctienganh"
+  },
+  {
+    "id": "quiz_094",
+    "category": "Cấu trúc kinh điển",
+    "hook_text": "3 giây thử tài! Chọn đáp án nào?",
+    "question_vi": "“Tôi cần bạn giúp tôi.”",
+    "options": [
+      {
+        "key": "A",
+        "text": "I need you to help me."
+      },
+      {
+        "key": "B",
+        "text": "I need you help me to."
+      },
+      {
+        "key": "C",
+        "text": "I need to you help me."
+      }
+    ],
+    "correct_key": "A",
+    "reveal_text_vi": "Đáp án đúng là A!",
+    "reveal_text_en": "I need you to help me.",
+    "explanation": {
+      "title": "BẪY KINH ĐIỂN: NEED + O + TO-V",
+      "main_rule": "need + người + to V : cần ai làm gì",
+      "trap_note": "Sau tân ngữ người dùng to V để nói hành động cần họ thực hiện.",
+      "voice_text": "Sau tân ngữ người dùng to V để nói hành động cần họ thực hiện. Vì vậy đáp án đúng là I need you to help me."
+    },
+    "outro_text": "Bạn làm đúng không? Comment đáp án nhé!",
+    "voice_vi": "vi-VN-HoaiMyNeural",
+    "voice_en": "en-US-ChristopherNeural",
+    "bg_query": "cozy cafe",
+    "caption": "Bẫy ngữ pháp NEED + O + TO-V ai cũng từng sai ít nhất 1 lần! #tienganh #quiz #englishquiz",
+    "hashtags": "#tienganh #learnontiktok #englishquiz #nguphaptienganh #hoctienganh"
+  },
+  {
+    "id": "quiz_095",
+    "category": "Cấu trúc kinh điển",
+    "hook_text": "3 giây thử tài! Chọn đáp án nào?",
+    "question_vi": "“Tôi muốn bạn ở lại.”",
+    "options": [
+      {
+        "key": "A",
+        "text": "I want you stay."
+      },
+      {
+        "key": "B",
+        "text": "I want you to stay."
+      },
+      {
+        "key": "C",
+        "text": "I want to you stay."
+      }
+    ],
+    "correct_key": "B",
+    "reveal_text_vi": "Đáp án đúng là B!",
+    "reveal_text_en": "I want you to stay.",
+    "explanation": {
+      "title": "BẪY KINH ĐIỂN: WANT + O + TO-V",
+      "main_rule": "want + người + to V : muốn ai làm gì",
+      "trap_note": "Cấu trúc chuẩn là want + tân ngữ + to V.",
+      "voice_text": "Cấu trúc chuẩn là want + tân ngữ + to V. Vì vậy đáp án đúng là I want you to stay."
+    },
+    "outro_text": "Bạn làm đúng không? Comment đáp án nhé!",
+    "voice_vi": "vi-VN-HoaiMyNeural",
+    "voice_en": "en-US-ChristopherNeural",
+    "bg_query": "coffee study desk",
+    "caption": "Bẫy ngữ pháp WANT + O + TO-V ai cũng từng sai ít nhất 1 lần! #tienganh #quiz #englishquiz",
+    "hashtags": "#tienganh #learnontiktok #englishquiz #nguphaptienganh #hoctienganh"
+  },
+  {
+    "id": "quiz_096",
+    "category": "Cấu trúc kinh điển",
+    "hook_text": "3 giây thử tài! Chọn đáp án nào?",
+    "question_vi": "“Cô ấy bảo tôi đóng cửa.”",
+    "options": [
+      {
+        "key": "A",
+        "text": "She told me close the door."
+      },
+      {
+        "key": "B",
+        "text": "She told me to close the door."
+      },
+      {
+        "key": "C",
+        "text": "She told to me close the door."
+      }
+    ],
+    "correct_key": "B",
+    "reveal_text_vi": "Đáp án đúng là B!",
+    "reveal_text_en": "She told me to close the door.",
+    "explanation": {
+      "title": "BẪY KINH ĐIỂN: TELL + O + TO-V",
+      "main_rule": "tell + người + to V : bảo ai làm gì",
+      "trap_note": "Tell someone to do something là cấu trúc chuẩn.",
+      "voice_text": "Tell someone to do something là cấu trúc chuẩn. Vì vậy đáp án đúng là She told me to close the door."
+    },
+    "outro_text": "Bạn làm đúng không? Comment đáp án nhé!",
+    "voice_vi": "vi-VN-HoaiMyNeural",
+    "voice_en": "en-US-ChristopherNeural",
+    "bg_query": "coffee study desk",
+    "caption": "Bẫy ngữ pháp TELL + O + TO-V ai cũng từng sai ít nhất 1 lần! #tienganh #quiz #englishquiz",
+    "hashtags": "#tienganh #learnontiktok #englishquiz #nguphaptienganh #hoctienganh"
+  },
+  {
+    "id": "quiz_097",
+    "category": "Cấu trúc kinh điển",
+    "hook_text": "3 giây thử tài! Chọn đáp án nào?",
+    "question_vi": "“Mẹ tôi cho phép tôi đi chơi.”",
+    "options": [
+      {
+        "key": "A",
+        "text": "My mom allowed me go out."
+      },
+      {
+        "key": "B",
+        "text": "My mom allowed me to go out."
+      },
+      {
+        "key": "C",
+        "text": "My mom allowed to me go out."
+      }
+    ],
+    "correct_key": "B",
+    "reveal_text_vi": "Đáp án đúng là B!",
+    "reveal_text_en": "My mom allowed me to go out.",
+    "explanation": {
+      "title": "BẪY KINH ĐIỂN: ALLOW + O + TO-V",
+      "main_rule": "allow + người + to V : cho phép ai làm gì",
+      "trap_note": "Sau allow + tân ngữ người dùng to V.",
+      "voice_text": "Sau allow + tân ngữ người dùng to V. Vì vậy đáp án đúng là My mom allowed me to go out."
+    },
+    "outro_text": "Bạn làm đúng không? Comment đáp án nhé!",
+    "voice_vi": "vi-VN-HoaiMyNeural",
+    "voice_en": "en-US-ChristopherNeural",
+    "bg_query": "student studying english",
+    "caption": "Bẫy ngữ pháp ALLOW + O + TO-V ai cũng từng sai ít nhất 1 lần! #tienganh #quiz #englishquiz",
+    "hashtags": "#tienganh #learnontiktok #englishquiz #nguphaptienganh #hoctienganh"
+  },
+  {
+    "id": "quiz_098",
+    "category": "Cấu trúc kinh điển",
+    "hook_text": "3 giây thử tài! Chọn đáp án nào?",
+    "question_vi": "“Họ khiến tôi phải chờ.”",
+    "options": [
+      {
+        "key": "A",
+        "text": "They made me to wait."
+      },
+      {
+        "key": "B",
+        "text": "They made me wait."
+      },
+      {
+        "key": "C",
+        "text": "They made me waiting."
+      }
+    ],
+    "correct_key": "B",
+    "reveal_text_vi": "Đáp án đúng là B!",
+    "reveal_text_en": "They made me wait.",
+    "explanation": {
+      "title": "BẪY KINH ĐIỂN: MAKE + O + V",
+      "main_rule": "make + người + V : khiến ai làm gì",
+      "trap_note": "Sau make + tân ngữ dùng động từ nguyên mẫu không 'to'.",
+      "voice_text": "Sau make + tân ngữ dùng động từ nguyên mẫu không 'to'. Vì vậy đáp án đúng là They made me wait."
+    },
+    "outro_text": "Bạn làm đúng không? Comment đáp án nhé!",
+    "voice_vi": "vi-VN-HoaiMyNeural",
+    "voice_en": "en-US-ChristopherNeural",
+    "bg_query": "student studying english",
+    "caption": "Bẫy ngữ pháp MAKE + O + V ai cũng từng sai ít nhất 1 lần! #tienganh #quiz #englishquiz",
+    "hashtags": "#tienganh #learnontiktok #englishquiz #nguphaptienganh #hoctienganh"
+  },
+  {
+    "id": "quiz_099",
+    "category": "Cấu trúc kinh điển",
+    "hook_text": "3 giây thử tài! Chọn đáp án nào?",
+    "question_vi": "“Tôi nhờ anh ấy sửa máy tính.”",
+    "options": [
+      {
+        "key": "A",
+        "text": "I had him repair my computer."
+      },
+      {
+        "key": "B",
+        "text": "I had him to repair my computer."
+      },
+      {
+        "key": "C",
+        "text": "I had him repairing my computer."
+      }
+    ],
+    "correct_key": "A",
+    "reveal_text_vi": "Đáp án đúng là A!",
+    "reveal_text_en": "I had him repair my computer.",
+    "explanation": {
+      "title": "BẪY KINH ĐIỂN: HAVE + O + V",
+      "main_rule": "have + người + V : nhờ/bảo ai làm gì",
+      "trap_note": "Cấu trúc sai khiến chủ động dùng have + O + V.",
+      "voice_text": "Cấu trúc sai khiến chủ động dùng have + O + V. Vì vậy đáp án đúng là I had him repair my computer."
+    },
+    "outro_text": "Bạn làm đúng không? Comment đáp án nhé!",
+    "voice_vi": "vi-VN-HoaiMyNeural",
+    "voice_en": "en-US-ChristopherNeural",
+    "bg_query": "library books",
+    "caption": "Bẫy ngữ pháp HAVE + O + V ai cũng từng sai ít nhất 1 lần! #tienganh #quiz #englishquiz",
+    "hashtags": "#tienganh #learnontiktok #englishquiz #nguphaptienganh #hoctienganh"
+  },
+  {
+    "id": "quiz_100",
+    "category": "Cấu trúc kinh điển",
+    "hook_text": "3 giây thử tài! Chọn đáp án nào?",
+    "question_vi": "“Tôi đã sửa xe.”",
+    "options": [
+      {
+        "key": "A",
+        "text": "I had my car repaired."
+      },
+      {
+        "key": "B",
+        "text": "I had my car repair."
+      },
+      {
+        "key": "C",
+        "text": "I had repaired my car by someone."
+      }
+    ],
+    "correct_key": "A",
+    "reveal_text_vi": "Đáp án đúng là A!",
+    "reveal_text_en": "I had my car repaired.",
+    "explanation": {
+      "title": "BẪY KINH ĐIỂN: HAVE + O + V3",
+      "main_rule": "have + vật + V3 : nhờ ai làm gì cho mình",
+      "trap_note": "Cấu trúc này diễn tả việc thuê/nhờ người khác thực hiện.",
+      "voice_text": "Cấu trúc này diễn tả việc thuê/nhờ người khác thực hiện. Vì vậy đáp án đúng là I had my car repaired."
+    },
+    "outro_text": "Bạn làm đúng không? Comment đáp án nhé!",
+    "voice_vi": "vi-VN-HoaiMyNeural",
+    "voice_en": "en-US-ChristopherNeural",
+    "bg_query": "sunset airport travel",
+    "caption": "Bẫy ngữ pháp HAVE + O + V3 ai cũng từng sai ít nhất 1 lần! #tienganh #quiz #englishquiz",
+    "hashtags": "#tienganh #learnontiktok #englishquiz #nguphaptienganh #hoctienganh"
+  }
+]

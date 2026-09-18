@@ -2,3 +2,15 @@ work/
 output/
 __pycache__/
 *.pyc
+*.pyo
+*.pyd
+
+# Test audio and media
+test*.mp3
+test*.wav
+
+# Backups and temporary files
+*.bak
+*_backup.json
+quiz_input.json
+

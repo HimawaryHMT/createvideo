@@ -1,25 +1,25 @@
 {
-  "word": "Fearless",
-  "word_vi": "Không sợ hãi",
-  "bg_query": "storm",
+  "word": "Sincere",
+  "word_vi": "Chân thành",
+  "bg_query": "warm light",
   "scenes": [
     {
       "style": "question",
-      "en": "What does it mean to be fearless?",
-      "vi": "Không sợ hãi là gì?"
+      "en": "What does it mean to be sincere?",
+      "vi": "Chân thành là gì?"
     },
     {
       "style": "quote_dark",
-      "en": "Fearless is not \"feeling no fear\".",
-      "vi": "Không sợ hãi không phải là \"không cảm thấy sợ\"."
+      "en": "Sincere is not \"saying nice things\".",
+      "vi": "Chân thành không phải là \"nói những điều dễ nghe\"."
     },
     {
       "style": "quote_gold",
-      "en": "Fearless is \"refusing to let fear make your decisions\".",
-      "vi": "Không sợ hãi là \"không để nỗi sợ quyết định thay bạn\"."
+      "en": "Sincere is \"meaning what you say and saying what you mean\".",
+      "vi": "Chân thành là \"nói điều mình thực sự nghĩ và sống đúng với điều mình nói\"."
     }
   ],
-  "caption": "Không sợ hãi là gì ?",
+  "caption": "Chân thành là gì ?",
   "hashtags": "#english #talkenglish #motivation #dongluc #dongluchoctap #cogang",
   "voice": "en-US-ChristopherNeural"
 }
