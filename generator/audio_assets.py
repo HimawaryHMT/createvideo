@@ -15,21 +15,21 @@ LOFI_MUSIC_URLS = [
 ]
 
 
-def ensure_sfx(work_dir: str) -> dict:
-    """Tao hoac lay file hieu ung am thanh (SFX) chuan 48kHz stereo."""
+def ensure_sfx(work_dir: str, force_refresh: bool = False) -> dict:
+    """Tao hoac lay file hieu ung am thanh (SFX) chuan 44.1kHz stereo."""
     os.makedirs(work_dir, exist_ok=True)
     whoosh_path = os.path.join(work_dir, "sfx_whoosh.wav")
     pop_path = os.path.join(work_dir, "sfx_pop.wav")
     tick_path = os.path.join(work_dir, "sfx_tick.wav")
     ding_path = os.path.join(work_dir, "sfx_ding.wav")
 
-    if not os.path.exists(whoosh_path) or os.path.getsize(whoosh_path) == 0:
+    if force_refresh or not os.path.exists(whoosh_path) or os.path.getsize(whoosh_path) == 0:
         _generate_whoosh(whoosh_path)
-    if not os.path.exists(pop_path) or os.path.getsize(pop_path) == 0:
+    if force_refresh or not os.path.exists(pop_path) or os.path.getsize(pop_path) == 0:
         _generate_pop(pop_path)
-    if not os.path.exists(tick_path) or os.path.getsize(tick_path) == 0:
+    if force_refresh or not os.path.exists(tick_path) or os.path.getsize(tick_path) == 0:
         _generate_clock_tick(tick_path)
-    if not os.path.exists(ding_path) or os.path.getsize(ding_path) == 0:
+    if force_refresh or not os.path.exists(ding_path) or os.path.getsize(ding_path) == 0:
         _generate_correct_ding(ding_path)
 
     return {
@@ -40,45 +40,57 @@ def ensure_sfx(work_dir: str) -> dict:
     }
 
 
-def _generate_whoosh(filename: str, dur: float = 0.32):
-    """Tao am thanh Whoosh luot gio muot ma cho chuyen canh."""
+def _generate_whoosh(filename: str, dur: float = 0.28):
+    """Tao am thanh luot gio Whoosh cuc em diu, mem mai, khong bi choi tai."""
     n_samples = int(dur * SR)
     with wave.open(filename, "wb") as w:
         w.setnchannels(CH)
         w.setsampwidth(SW)
         w.setframerate(SR)
         frames = bytearray()
+        phase = 0.0
+        last_noise = 0.0
         for i in range(n_samples):
             t = i / SR
             p = i / n_samples
-            env = (math.sin(math.pi * p) ** 2)
-            freq = 300.0 + 1000.0 * math.sin(math.pi * p)
-            noise = (random.random() * 2.0 - 1.0)
-            tone = math.sin(2.0 * math.pi * freq * t)
-            sig = (tone * 0.35 + noise * 0.65) * env * 0.38
+            env = math.sin(math.pi * p) ** 3
+            # Tang tan so nhe nhang trong dai tram - trung (160Hz - 340Hz)
+            freq = 160.0 + 180.0 * math.sin(math.pi * p)
+            phase += 2.0 * math.pi * freq / SR
+            # Loc low-pass tieng gio (~350Hz) de loai bo hoan toan tap am trang gat tai
+            raw_noise = (random.random() * 2.0 - 1.0)
+            last_noise += 0.08 * (raw_noise - last_noise)
+            sig = (math.sin(phase) * 0.50 + last_noise * 0.50) * env * 0.16
             val = int(max(-1.0, min(1.0, sig)) * 32767)
             frames.extend(struct.pack("<hh", val, val))
         w.writeframes(frames)
 
 
-def _generate_pop(filename: str, dur: float = 0.18):
-    """Tao am thanh Pop/Ding nhe nhang khi tu khoa hoac the xuat hien."""
+def _generate_pop(filename: str, dur: float = 0.22):
+    """Tao am thanh Pop / Chime thuy tinh nhe nhang, trong treo va em ai khi bat dau video."""
     n_samples = int(dur * SR)
     with wave.open(filename, "wb") as w:
         w.setnchannels(CH)
         w.setsampwidth(SW)
         w.setframerate(SR)
         frames = bytearray()
+        phase1 = 0.0
+        phase2 = 0.0
+        f1 = 587.33   # D5 - am sac am ap, vui tuoi
+        f2 = 1174.66  # D6 - hoa am thanh thoat, trong treo
         for i in range(n_samples):
             t = i / SR
-            env = math.exp(-22.0 * t)
-            freq = 480.0 + 320.0 * math.exp(-35.0 * t)
-            harm = math.sin(2.0 * math.pi * (freq * 2.0) * t) * 0.25
-            fund = math.sin(2.0 * math.pi * freq * t) * 0.75
-            sig = (fund + harm) * env * 0.5
+            # Smooth attack 6ms de bo hoan toan tieng click gai tai
+            attack = min(1.0, t / 0.006)
+            decay = math.exp(-16.0 * t)
+            env = attack * decay
+            phase1 += 2.0 * math.pi * f1 / SR
+            phase2 += 2.0 * math.pi * f2 / SR
+            sig = (math.sin(phase1) * 0.70 + math.sin(phase2) * 0.25) * env * 0.25
             val = int(max(-1.0, min(1.0, sig)) * 32767)
             frames.extend(struct.pack("<hh", val, val))
         w.writeframes(frames)
+
 
 
 def _generate_clock_tick(filename: str, dur: float = 0.08):

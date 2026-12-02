@@ -52,10 +52,12 @@ echo [CreateVideo-Quiz] Dang su dung Python: !PY!
 !PY! run_quiz_daily.py
 
 if !ERRORLEVEL! neq 0 (
-    echo [ERROR] Co loi xay ra khi tao video Quiz (Ma loi: !ERRORLEVEL!)
+    echo [ERROR] Co loi xay ra khi tao video Quiz - Ma loi: !ERRORLEVEL!
     pause
     exit /b !ERRORLEVEL!
 )
 
-pause
-exit /b 0
+echo.
+echo [OK] Hoan tat tao video Quiz thanh cong! Cua so se tu dong tat sau 2 giay...
+ping -n 3 127.0.0.1 >nul
+exit 0

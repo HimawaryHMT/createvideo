@@ -57,9 +57,10 @@ if !ERRORLEVEL! neq 0 (
     exit /b !ERRORLEVEL!
 )
 
-echo [OK] Hoan tat tao video thanh cong!
-pause
-exit /b 0
+echo.
+echo [OK] Hoan tat tao video thanh cong! Cua so se tu dong tat sau 2 giay...
+ping -n 3 127.0.0.1 >nul
+exit 0
 
 
 

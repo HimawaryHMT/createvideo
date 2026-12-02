@@ -154,6 +154,40 @@ Khoi dong lai vong: xoa work/.last_idx.
 
 ---
 
+## 6.2. Định dạng mới: Đoán Từ Tiếng Anh Trong 5s (Wordle-Style 13–15s)
+
+Định dạng video tương tác dạng giải đố ô chữ kích thích sự tò mò và phản xạ:
+* **Hook mạnh mẽ (0 - 3s)**: Huy hiệu thử thách nổi bật + nghĩa tiếng Việt + hàng ô chữ xuất hiện với duy nhất chữ cái đầu tiên (ví dụ: `P _ _ _ _ _ _ _ _ _`) + giọng đọc VN: *"Bạn có thể đoán từ này trong vòng 5 giây?"*.
+* **Countdown 5s (3s - 8s)**: Đồng hồ đếm ngược $5 \to 4 \to 3 \to 2 \to 1$ + thanh năng lượng co dần + 5 nhịp tích tắc dồn dập.
+* **Reveal (8s - 11s)**: Toàn bộ ô chữ lật mở bung sáng màu xanh Emerald + chuông Ding + giọng đọc bản ngữ chuẩn + phiên âm IPA + từ loại.
+* **Ví dụ & Outro (11s - 14s)**: Thẻ câu ví dụ song ngữ + kêu gọi bình luận đáp án.
+
+### Cách sử dụng:
+1. **Tự động 1-Click**: Click đúp vào file `run_guess_daily.bat`. Hệ thống sẽ:
+   - Tự động lấy từ vựng tiếp theo từ `guess_pool.json` (ghi nhớ tiến độ tại `work/.guess_last_idx`).
+   - Tự ghi vào `guess_input.json`.
+   - Sinh video Full HD dọc 1080x1920 (13-15s) vào thư mục `output/`.
+2. **Chạy thủ công qua terminal**:
+   ```bash
+   python guess_main.py guess_input.json
+   ```
+3. **Thêm từ mới vào kho**:
+   Chỉ cần thêm 1 object vào mảng trong `guess_pool.json`.
+
+---
+
+## 6.3. Master Launcher 1-Click: Chạy cùng lúc cả 3 loại video (`run_all.bat`)
+
+Để tiết kiệm thời gian, bạn chỉ cần click đúp vào file **`run_all.bat`**:
+* Hệ thống sẽ tự động mở **3 cửa sổ độc lập** và render đồng thời cả 3 loại video:
+  1. **Video Từ vựng giao tiếp** (`run_daily.bat`)
+  2. **Video English Quiz 16–18s** (`run_quiz_daily.bat`)
+  3. **Video Đoán từ 5s Wordle** (`run_guess_daily.bat`)
+* Mỗi tiến trình sử dụng thư mục cache và file âm thanh riêng biệt nên hoàn toàn an toàn khi chạy song song.
+* Sau khi render xong, cả 3 video thành phẩm sẽ cùng xuất hiện tại thư mục `output/`.
+
+---
+
 ## 7. Them / sua noi dung
 
 - Them tu moi: them 1 object vao mang content_pool.json (copy cau truc input.json,

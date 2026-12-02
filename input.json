@@ -1,25 +1,25 @@
 {
-  "word": "Sincere",
-  "word_vi": "Chân thành",
-  "bg_query": "warm light",
+  "word": "Respectful",
+  "word_vi": "Biết lắng nghe",
+  "bg_query": "listening",
   "scenes": [
     {
       "style": "question",
-      "en": "What does it mean to be sincere?",
-      "vi": "Chân thành là gì?"
+      "en": "What does it mean to truly listen?",
+      "vi": "Biết lắng nghe là gì?"
     },
     {
       "style": "quote_dark",
-      "en": "Sincere is not \"saying nice things\".",
-      "vi": "Chân thành không phải là \"nói những điều dễ nghe\"."
+      "en": "Listening is not \"waiting for your turn to speak\".",
+      "vi": "Lắng nghe không phải là \"chờ đến lượt mình nói\"."
     },
     {
       "style": "quote_gold",
-      "en": "Sincere is \"meaning what you say and saying what you mean\".",
-      "vi": "Chân thành là \"nói điều mình thực sự nghĩ và sống đúng với điều mình nói\"."
+      "en": "Listening is \"trying to understand before trying to be understood\".",
+      "vi": "Lắng nghe là \"cố gắng thấu hiểu trước khi muốn người khác hiểu mình\"."
     }
   ],
-  "caption": "Chân thành là gì ?",
+  "caption": "Biết lắng nghe là gì ?",
   "hashtags": "#english #talkenglish #motivation #dongluc #dongluchoctap #cogang",
   "voice": "en-US-ChristopherNeural"
 }

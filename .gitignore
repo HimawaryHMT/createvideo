@@ -13,4 +13,5 @@ test*.wav
 *.bak
 *_backup.json
 quiz_input.json
+guess_input.json
 

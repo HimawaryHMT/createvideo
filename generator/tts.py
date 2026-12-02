@@ -93,21 +93,31 @@ async def _synth_with_retry(text: str, voice: str, out_path: str, rate: str, pit
     last_err = None
     current_voice = voice
     current_wb = need_wb
+    current_rate = rate
+    current_pitch = pitch
+    tried_default_prosody = (rate == "+0%" and pitch == "+0Hz")
+    tried_fallback_voice = False
     
     for attempt in range(1, max_retries + 1):
         try:
-            return await _synth_with_timings_once(text, current_voice, out_path, rate, pitch, with_word_boundary=current_wb)
+            return await _synth_with_timings_once(text, current_voice, out_path, current_rate, current_pitch, with_word_boundary=current_wb)
         except Exception as e:
             last_err = e
-            # Neu dang bat WordBoundary ma bi loi, lan thu tiep theo tat WordBoundary
-            if current_wb:
-                current_wb = False
-                print(f"    [TTS Warning] WordBoundary gay loi, thu lai che do audio chuan...")
-            elif attempt == 2 and current_voice in FALLBACK_VOICES:
-                current_voice = FALLBACK_VOICES[current_voice]
-                print(f"    [TTS Fallback] Dang thu doi sang giong doc du phong: {current_voice}...")
-
             if attempt < max_retries:
+                # Neu dang bat WordBoundary ma bi loi, lan thu tiep theo tat WordBoundary
+                if current_wb:
+                    current_wb = False
+                    print(f"    [TTS Warning] WordBoundary gay loi, thu lai che do audio chuan...")
+                elif not tried_default_prosody:
+                    tried_default_prosody = True
+                    current_rate = "+0%"
+                    current_pitch = "+0Hz"
+                    print(f"    [TTS Fallback] Thu lai voi toc do/cao do mac dinh (+0%, +0Hz)...")
+                elif not tried_fallback_voice and current_voice in FALLBACK_VOICES:
+                    tried_fallback_voice = True
+                    current_voice = FALLBACK_VOICES[current_voice]
+                    print(f"    [TTS Fallback] Dang thu doi sang giong doc du phong: {current_voice}...")
+
                 wait_time = attempt * 1.8
                 print(f"    [TTS Warning] Server Edge-TTS ban ({e.__class__.__name__}). Thu lai {attempt}/{max_retries} sau {wait_time:.1f}s...")
                 await asyncio.sleep(wait_time)
