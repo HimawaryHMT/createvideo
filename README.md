@@ -1,4 +1,4 @@
-﻿# CreateVideo — Tạo video TikTok tiếng Anh giao tiếp tự động
+# CreateVideo — Tạo video TikTok tiếng Anh giao tiếp tự động
 
 Cong cu dong lenh tao video TikTok kieu kenh "Tieng Anh giao tiep online":
 mot tu vung tieng Anh + nghia tieng Viet, giong doc tu dong (edge-tts), nen video
@@ -129,18 +129,62 @@ xoay vong qua toan bo 110 tu roi moi lap lai.
 
 Khoi dong lai vong: xoa work/.last_idx.
 
-### Len lich Task Scheduler (da cai san)
+---
 
-- Task: CreateVideoDaily — chay run_daily.bat luc 16:00 hang ngay.
-- Quan ly:
-  schtasks /Query  /TN CreateVideoDaily
-  schtasks /Delete /TN CreateVideoDaily /F
-- Dang ky lai (neu can):
-  schtasks /Create /TN "CreateVideoDaily" /TR '"D:\Project Individual\CreateVideo\run_daily.bat"' /SC DAILY /ST 16:00 /F
-- run_daily.bat tu tim python hop le (path codex-runtime -> python -> py -3),
-  roi cd vao thu muc du an nen khong can quan tam duong dan tuong doi.
+## 6.1. Định dạng mới: English Quiz 16–18s (Tăng Retention & 1-Click .bat)
 
-Luu y: Task chi chay khi ban da dang nhap may. Neu tat may luc 16:00, video ngay do bo qua.
+Định dạng video trắc nghiệm tương tác giúp tăng tối đa tỷ lệ giữ chân người xem:
+* **Hook (0 - 3.5s)**: Giọng VN đọc câu hỏi + 3 lựa chọn A, B, C.
+* **Countdown (3.5s - 6.5s)**: Đồng hồ đếm ngược $3 \to 2 \to 1$ + SFX tích tắc đồng hồ.
+* **Reveal (6.5s - 8.5s)**: Đáp án đúng phát sáng xanh Emerald + SFX chuông Ding + Đọc câu tiếng Anh chuẩn.
+* **Giải thích (8.5s - 15.5s)**: Phân tích cấu trúc ngữ pháp ngắn gọn, chỉ rõ bẫy thường gặp.
+* **Outro (15.5s - 17.5s)**: Kêu gọi comment & follow.
+
+### Cách sử dụng:
+1. **Tự động 1-Click**: Click đúp vào file `run_quiz_daily.bat`. Hệ thống sẽ:
+   - Tự động lấy câu hỏi tiếp theo từ `quiz_pool.json` (ghi nhớ tiến độ tại `work/.quiz_last_idx`).
+   - Tự ghi vào `quiz_input.json`.
+   - Sinh video Full HD dọc 1080x1920 (16-18s) vào thư mục `output/`.
+2. **Chạy thủ công qua terminal**:
+   ```bash
+   python quiz_main.py quiz_input.json
+   ```
+3. **Thêm câu hỏi mới vào kho**:
+   Chỉ cần thêm 1 object vào mảng trong `quiz_pool.json` theo đúng cấu trúc của `quiz_input.json`.
+
+---
+
+## 6.2. Định dạng mới: Đoán Từ Tiếng Anh Trong 5s (Wordle-Style 13–15s)
+
+Định dạng video tương tác dạng giải đố ô chữ kích thích sự tò mò và phản xạ:
+* **Hook mạnh mẽ (0 - 3s)**: Huy hiệu thử thách nổi bật + nghĩa tiếng Việt + hàng ô chữ xuất hiện với duy nhất chữ cái đầu tiên (ví dụ: `P _ _ _ _ _ _ _ _ _`) + giọng đọc VN: *"Bạn có thể đoán từ này trong vòng 5 giây?"*.
+* **Countdown 5s (3s - 8s)**: Đồng hồ đếm ngược $5 \to 4 \to 3 \to 2 \to 1$ + thanh năng lượng co dần + 5 nhịp tích tắc dồn dập.
+* **Reveal (8s - 11s)**: Toàn bộ ô chữ lật mở bung sáng màu xanh Emerald + chuông Ding + giọng đọc bản ngữ chuẩn + phiên âm IPA + từ loại.
+* **Ví dụ & Outro (11s - 14s)**: Thẻ câu ví dụ song ngữ + kêu gọi bình luận đáp án.
+
+### Cách sử dụng:
+1. **Tự động 1-Click**: Click đúp vào file `run_guess_daily.bat`. Hệ thống sẽ:
+   - Tự động lấy từ vựng tiếp theo từ `guess_pool.json` (ghi nhớ tiến độ tại `work/.guess_last_idx`).
+   - Tự ghi vào `guess_input.json`.
+   - Sinh video Full HD dọc 1080x1920 (13-15s) vào thư mục `output/`.
+2. **Chạy thủ công qua terminal**:
+   ```bash
+   python guess_main.py guess_input.json
+   ```
+3. **Thêm từ mới vào kho**:
+   Chỉ cần thêm 1 object vào mảng trong `guess_pool.json`.
+
+---
+
+## 6.3. Master Launcher 1-Click: Chạy cùng lúc cả 3 loại video (`run_all.bat`)
+
+Để tiết kiệm thời gian, bạn chỉ cần click đúp vào file **`run_all.bat`**:
+* Hệ thống sẽ tự động mở **3 cửa sổ độc lập** và render đồng thời cả 3 loại video:
+  1. **Video Từ vựng giao tiếp** (`run_daily.bat`)
+  2. **Video English Quiz 16–18s** (`run_quiz_daily.bat`)
+  3. **Video Đoán từ 5s Wordle** (`run_guess_daily.bat`)
+* Mỗi tiến trình sử dụng thư mục cache và file âm thanh riêng biệt nên hoàn toàn an toàn khi chạy song song.
+* Sau khi render xong, cả 3 video thành phẩm sẽ cùng xuất hiện tại thư mục `output/`.
 
 ---
 

@@ -1,25 +1,25 @@
 {
-  "word": "Loyal",
-  "word_vi": "Trung thành",
-  "bg_query": "friends",
+  "word": "Respectful",
+  "word_vi": "Biết lắng nghe",
+  "bg_query": "listening",
   "scenes": [
     {
       "style": "question",
-      "en": "What does it mean to be loyal?",
-      "vi": "Trung thành là gì?"
+      "en": "What does it mean to truly listen?",
+      "vi": "Biết lắng nghe là gì?"
     },
     {
       "style": "quote_dark",
-      "en": "Loyal is not \"agreeing with everything\".",
-      "vi": "Trung thành không phải là \"đồng ý với mọi thứ\"."
+      "en": "Listening is not \"waiting for your turn to speak\".",
+      "vi": "Lắng nghe không phải là \"chờ đến lượt mình nói\"."
     },
     {
       "style": "quote_gold",
-      "en": "Loyal is \"staying true even when things get difficult\".",
-      "vi": "Trung thành là \"giữ lòng chân thành ngay cả khi mọi thứ trở nên khó khăn\"."
+      "en": "Listening is \"trying to understand before trying to be understood\".",
+      "vi": "Lắng nghe là \"cố gắng thấu hiểu trước khi muốn người khác hiểu mình\"."
     }
   ],
-  "caption": "Trung thành là gì ?",
+  "caption": "Biết lắng nghe là gì ?",
   "hashtags": "#english #talkenglish #motivation #dongluc #dongluchoctap #cogang",
   "voice": "en-US-ChristopherNeural"
 }
